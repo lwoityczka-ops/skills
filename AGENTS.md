@@ -1,5 +1,11 @@
 # Skills Repo Instructions
 
+## New project kickoff
+
+Start every new project with [spec-kit](https://github.com/github/spec-kit) before using any other tool in the [project toolbox](TOOLBOX.md). Follow this order.
+
+`specify init` → `/specify` → `/plan` → `/tasks` → `/implement`
+
 ## Slash-menu names
 
 For new skills, use the lowercase, hyphenated skill folder name as the `name` in `SKILL.md` and as `interface.display_name` in `agents/openai.yaml` when present. For example, use `discover-your-genius` without a leading slash. Article and README titles can still use title case.
