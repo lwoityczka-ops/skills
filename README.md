@@ -1,5 +1,7 @@
 # Skills
 
+[Project toolbox](TOOLBOX.md) · 13 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
+
 Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
 ## Go deeper
