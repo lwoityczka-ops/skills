@@ -21,5 +21,6 @@ Start every new project with spec-kit before using any other resource.
 13. [SuperPlane software factory](https://github.com/superplanehq/superplane)
 14. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 15. [Ruflo](https://github.com/ruvnet/ruflo)
+16. [Heretic](https://github.com/p-e-w/heretic)
 
 Use #11’s `/spec` workflow for additional specification review and #13 for execution when needed.
