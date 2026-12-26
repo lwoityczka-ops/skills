@@ -1,6 +1,6 @@
 # Skills
 
-[Project toolbox](TOOLBOX.md) · 18 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
+[Project toolbox](TOOLBOX.md) · 23 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
 
 Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
@@ -16,6 +16,10 @@ MotionSites is #17 in the [project toolbox](TOOLBOX.md#motionsites-in-codex). In
 ## External sales-outreach platform
 
 Sellbird is #18 in the [project toolbox](TOOLBOX.md#sellbird-in-codex). Install the pinned official release using `bash scripts/install-sellbird-codex.sh`; connect MCP and configure mailboxes only separately with approval.
+
+## Additional creative skills
+
+Resources #19–23 add Anti-Algorithm, Scrolltide AI Studio, Visualize, Shorts Studio Skills and Sprite Stacking. See the [creative skill suite setup](TOOLBOX.md#creative-skill-suite-in-codex) and run `bash scripts/install-creative-skills-codex.sh`.
 
 ## Available Skills
 
