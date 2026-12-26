@@ -19,3 +19,7 @@ After creating or editing any skill (single `<skill>/SKILL.md` or bundled `<pack
 ```
 
 This syncs to Claude (`~/.claude/skills`), Codex (`~/.codex/skills` and `~/.agents/skills`), and Antigravity (`~/.gemini/config/skills`). Git `post-commit` and `post-merge` hooks also run this automatically for changed skills (`./scripts/install-skills.sh --install-hooks` to set up on a fresh clone).
+
+## Frontend design (MotionSites)
+
+After the required spec-kit kickoff and planning, consider toolbox resource #17 for website and landing-page design, motion-led storytelling and visual QA. Use the official installed `$motionsites-web-builder`, `$cinematic-scroll-websites` or `$walk-in` skill when appropriate. Keep interfaces visually distinct, use authorized media, maintain accessibility and verify desktop/mobile layouts. For setup, run `bash scripts/install-motionsites-codex.sh`; restricted upstream examples and media must not be committed here.
