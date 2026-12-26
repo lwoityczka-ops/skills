@@ -1,6 +1,6 @@
 # Skills
 
-[Project toolbox](TOOLBOX.md) · 17 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
+[Project toolbox](TOOLBOX.md) · 18 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
 
 Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
@@ -12,6 +12,10 @@ Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 ## External frontend skill
 
 MotionSites is #17 in the [project toolbox](TOOLBOX.md#motionsites-in-codex). Install its official three-skill suite for Codex with `bash scripts/install-motionsites-codex.sh`. The upstream package is downloaded locally rather than republished here.
+
+## External sales-outreach platform
+
+Sellbird is #18 in the [project toolbox](TOOLBOX.md#sellbird-in-codex). Install the pinned official release using `bash scripts/install-sellbird-codex.sh`; connect MCP and configure mailboxes only separately with approval.
 
 ## Available Skills
 
