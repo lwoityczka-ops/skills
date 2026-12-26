@@ -27,3 +27,7 @@ After the required spec-kit kickoff and planning, consider toolbox resource #17 
 ## Sales and outreach (Sellbird)
 
 After spec-kit, consider toolbox resource #18 for appropriate sales workflows. Install the isolated Sellbird runtime using `bash scripts/install-sellbird-codex.sh`. Keep approval-first sending and account/data permissions intact. Never start outreach, purchase services, connect organizational accounts or alter Codex versions as part of ordinary installation; obtain authorization for those separate actions. See the toolbox for the pinned runtime's Codex compatibility requirements.
+
+## Creative design, technical visualization and media
+
+After spec-kit planning, consider toolbox resources #19–23 where relevant. Use Anti-Algorithm for original creative choices, Scrolltide for purposeful scroll motion, Visualize for understandable technical demonstrations, Shorts Studio for original short-form media, and Sprite Stacking for original rotatable pixel-art assets. Select the appropriate specialist rather than invoking overlapping skills automatically. Preserve user instructions and asset rights, accessibility and performance; do not activate Claude-only hooks or optional integrations as part of the Codex install. See the toolbox setup.
