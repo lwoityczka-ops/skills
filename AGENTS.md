@@ -23,3 +23,7 @@ This syncs to Claude (`~/.claude/skills`), Codex (`~/.codex/skills` and `~/.agen
 ## Frontend design (MotionSites)
 
 After the required spec-kit kickoff and planning, consider toolbox resource #17 for website and landing-page design, motion-led storytelling and visual QA. Use the official installed `$motionsites-web-builder`, `$cinematic-scroll-websites` or `$walk-in` skill when appropriate. Keep interfaces visually distinct, use authorized media, maintain accessibility and verify desktop/mobile layouts. For setup, run `bash scripts/install-motionsites-codex.sh`; restricted upstream examples and media must not be committed here.
+
+## Sales and outreach (Sellbird)
+
+After spec-kit, consider toolbox resource #18 for appropriate sales workflows. Install the isolated Sellbird runtime using `bash scripts/install-sellbird-codex.sh`. Keep approval-first sending and account/data permissions intact. Never start outreach, purchase services, connect organizational accounts or alter Codex versions as part of ordinary installation; obtain authorization for those separate actions. See the toolbox for the pinned runtime's Codex compatibility requirements.
