@@ -1,6 +1,6 @@
 # Skills
 
-[Project toolbox](TOOLBOX.md) · 16 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
+[Project toolbox](TOOLBOX.md) · 17 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
 
 Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
@@ -8,6 +8,10 @@ Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
 > **Part of Attention Heads Agent Skills**  
 > Every skill in this repo is free, open-source, and installable in one click. For field notes, before/after benchmarks, and new skill releases as they ship, read the companion dispatches at **[attentionheads.ai/s/agent-skills](https://www.attentionheads.ai/s/agent-skills?utm_source=github&utm_medium=readme&utm_campaign=skills-repo)** or [subscribe free](https://www.attentionheads.ai/subscribe?utm_source=github&utm_medium=readme&utm_campaign=skills-repo).
+
+## External frontend skill
+
+MotionSites is #17 in the [project toolbox](TOOLBOX.md#motionsites-in-codex). Install its official three-skill suite for Codex with `bash scripts/install-motionsites-codex.sh`. The upstream package is downloaded locally rather than republished here.
 
 ## Available Skills
 
