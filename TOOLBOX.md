@@ -24,6 +24,11 @@ Start every new project with spec-kit before using any other resource.
 16. [Heretic](https://github.com/p-e-w/heretic)
 17. [MotionSites Cinematic Web Builder](https://github.com/Motionsites-AI/claude-skill) — original frontend design, animation and visual QA; [Codex setup](#motionsites-in-codex)
 18. [Sellbird](https://github.com/ethanplusai/sellbird) — self-hosted sales prospecting and outreach platform; [Codex setup](#sellbird-in-codex)
+19. [Anti-Algorithm](https://github.com/mankidev/antialgorithm) — original creative ideation and design; [Codex setup](#creative-skill-suite-in-codex)
+20. [Scrolltide AI Studio](https://github.com/scrolltide/ai-studio-skill) — animated scroll-driven sites; [Codex setup](#creative-skill-suite-in-codex)
+21. [Visualize](https://github.com/Aaryan1524/Visualize) — interactive technical and educational visualizations; [Codex setup](#creative-skill-suite-in-codex)
+22. [Shorts Studio Skills (formerly Claude Shorts)](https://github.com/fahniazz/shorts-studio-skills) — short-form video, animation and captions; [Codex setup](#creative-skill-suite-in-codex)
+23. [Sprite Stacking (ply2d)](https://github.com/danielwh2/ply2d) — rotatable 2.5D pixel-art and sprite stacks; [Codex setup](#creative-skill-suite-in-codex)
 
 Use #11’s `/spec` workflow for additional specification review and #13 for execution when needed.
 
@@ -56,3 +61,25 @@ To connect on an authorized machine, preview the changes and confirm only the Se
 ```
 
 Start a fresh Codex session after connecting. Its MCP integration requires the Sellbird dashboard to be running, and its separate model runtime requires **Codex CLI 0.159.3 exactly**, Python 3.11+, and macOS or Linux. Do not replace the main Codex CLI automatically. See the [official Codex compatibility guide](https://github.com/ethanplusai/sellbird/blob/v0.5.0/docs/codex.md) and [configuration guide](https://github.com/ethanplusai/sellbird/blob/v0.5.0/docs/configuration.md). Review the upstream license for distribution and integration obligations. 
+
+## Creative skill suite in Codex
+
+Install the eight skill folders from the five official repositories (#19–23) with:
+
+```bash
+bash scripts/install-creative-skills-codex.sh
+# Optional: install Visualize's Node dependencies (Node.js 24+):
+bash scripts/install-creative-skills-codex.sh --with-visualize-deps
+```
+
+| Repository | Pinned source commit | Skill invocation |
+| --- | --- | --- |
+| [Anti-Algorithm](https://github.com/mankidev/antialgorithm) | [`71e13cd50228`](https://github.com/mankidev/antialgorithm/commit/71e13cd50228f9191d941e969ed5cb4b3f952224) | $antialgorithm |
+| [Scrolltide AI Studio](https://github.com/scrolltide/ai-studio-skill) | [`c8c10b236cb6`](https://github.com/scrolltide/ai-studio-skill/commit/c8c10b236cb6be5ad3bb30e31b51bfe521ad23a8) | $scrolltide-ai-studio |
+| [Visualize](https://github.com/Aaryan1524/Visualize) | [`3acbc7f0e66c`](https://github.com/Aaryan1524/Visualize/commit/3acbc7f0e66c2236a3e483356a5b334aa228b6f0) | $visualize |
+| [Shorts Studio Skills (formerly Claude Shorts)](https://github.com/fahniazz/shorts-studio-skills) | [`63b9d9f9f1d3`](https://github.com/fahniazz/shorts-studio-skills/commit/63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee) | $cartoon-3d-short, $captions, $minecraft-shorts, $minecraft-story |
+| [Sprite Stacking (ply2d)](https://github.com/danielwh2/ply2d) | [`d375859b6950`](https://github.com/danielwh2/ply2d/commit/d375859b6950fd9b33c91dbf69a991bbf1e4a784) | $sprite-stacking |
+
+After spec-kit, select only the relevant skill. Anti-Algorithm helps challenge generic designs; MotionSites and Scrolltide are alternatives for carefully chosen original motion design. Visualize supports explanatory simulations; the Shorts and Sprite Stacking tools support original video/game assets. Use original or authorized assets; do not reproduce proprietary products or identities, games or copyrighted music. Redistribute no restricted Scrolltide template collections.
+
+The installer copies source to `~/.agents/skills` and the Shorts voxel engine source to `~/.local/share/shorts-studio-skills/engines/minecraft`. It does not overwrite differing installs, configure Claude-only hooks, download Minecraft assets, install browsers, register optional MCPs, or run renderers. Check the upstream READMEs for project-specific browser, Python, Remotion, ffmpeg, and rendering dependencies. Visualize requires Node 24+; Shorts and ply2d require Node 20+ for their tooling. Restart Codex after installation.
