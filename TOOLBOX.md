@@ -50,6 +50,32 @@ Start every new project with spec-kit before using any other resource.
 42. [claude-skills](https://github.com/alirezarezvani/claude-skills) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
 43. [claude-for-legal](https://github.com/anthropics/claude-for-legal) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
 44. [financial-services](https://github.com/anthropics/financial-services) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
+45. [Anthropic Agent Skills](https://github.com/anthropics/skills) — 8 new official document/design/development skill folders; skill-creator already native; frontend-design remains #38.
+46. [iArt Motion Skills](https://github.com/iart-ai/motion-skills) — 10 pinned motion and video skill folders; runtime dependencies and optional cloud transcription are separate.
+47. [RAEA](https://github.com/shinyobjectz/raea) — GPU-powered React/TypeScript rendering engine for original videos, motion, 3D and games. Desktop/GPU install requires a compatible device and license review.
+48. [RSCode](https://github.com/rokartur/rscode) — Rust-based code editor; optional desktop editor, do not replace existing editor or import secrets automatically.
+49. [Last30Days](https://github.com/mvanhorn/last30days-skill) — Recent-topic research; runtime handles browser cookies and optional authenticated sources. Keep disabled until separate privacy/runtime review.
+50. [Postiz](https://github.com/gitroomhq/postiz-app) — Social scheduling platform; evaluate local hosting/cost and account permissions separately; draft-only until approval.
+51. [IG Skill (identity pending)](https://github.com/Jakeschincariol/instagram-agent-skill) — Likely match from screenshot; another matching name is https://github.com/psabbagh/ig-skills. Confirm exact source before activation; draft-only, no automated engagement.
+52. [TrendRadar](https://github.com/sansan0/TrendRadar) — RSS/news topic monitoring; self-hosting, APIs and notification integrations require separate review.
+53. [Popost](https://github.com/PopostAI/popost) — Social content planning/remaking tool; restrict use to original, licensed or user-owned material. No reproduction of protected assets or music.
+54. [OpenShorts](https://github.com/mutonby/openshorts) — Self-hosted video clip generator; assess GPU/CPU, provider costs and permissions; no automatic posting.
+55. [ScrapeCreators Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) — Likely match to Research/SC screenshot logo; requires separate API key, provider terms, cost and public-data review.
+56. [Intentional UI review](./intentional-ui-review/) — 21 context-dependent design-quality signals, authentic content and accessibility.
+57. [Cinematic game rendering](./cinematic-game-rendering/) — Six visual-fidelity passes with GPU performance verification.
+58. [Production performance gate](./production-performance-gate/) — Five pre-launch performance checks, staging baselines and cost controls.
+59. [Launch security gate](./launch-security-gate/) — 18 baseline controls plus evidence-based access, privacy and incident readiness checks.
+60. [Mobile edge-case QA](./mobile-edge-case-qa/) — 19 practical negative-path and cross-device scenarios.
+61. [HyperWrite](https://www.hyperwriteai.com/) — Hosted writing assistant; public/non-sensitive inputs only.
+62. [ResearchRabbit](https://www.researchrabbit.ai/) — Literature discovery and citation-network research; validate cited papers.
+63. [Liner](https://getliner.com/) — Hosted search and research assistant; verify claims against source documents.
+64. [AskYourPDF](https://askyourpdf.com/) — Document question answering; no private files uploaded without authorization.
+65. [Dreamina](https://dreamina.capcut.com/) — Image/video creation service; use original or authorized material.
+66. [OpusClip](https://www.opus.pro/) — Video clipping; use owned/licensed footage; no automatic posting.
+67. [NaturalReader](https://www.naturalreaders.com/) — Text-to-speech; verify applicable commercial or educational license.
+68. [Prezi](https://prezi.com/) — Presentation platform; review account and export requirements.
+69. [Turbo AI](https://www.turbo.ai/) — Study notes, quizzes and flashcards; no learner, client or employee data uploads without authorization.
+70. [Venice AI](https://venice.ai/) — Hosted AI assistant; provider processing and tier choices require privacy review; no confidential data or unrestricted model policy overrides.
 
 Use #11’s `/spec` workflow for additional specification review and #13 for execution when needed.
 
@@ -120,3 +146,35 @@ python3 scripts/install-reviewed-dev-skills.py --verify-installed
 Restart Codex to use `$humanizer`, `$karpathy-guidelines`, `$frontend-design`, `$copywriting`, `$hook-generator`, `$post-writer`, and `$voice-builder`. These are selected skills from five sources, not the complete marketing or social media packs. The installer copies only pinned, hash-checked skill text and associated source documentation; it does not execute upstream scripts, install packages, start workers, or activate MCP servers. It refuses differing existing installations. Keep TLS verification enabled; do not bypass network or certificate failures.
 
 Superpowers, Context7 and Firecrawl should be connected separately via a compatible native plugin or explicitly reviewed configuration. NotebookLM's listed skill is archived and remains disabled. Other tools require independent compatibility, license, privacy and runtime review before activation. Do not grant access to confidential records, credentials, browser profiles, organizational accounts or exports just to install a tool. No automatic outreach, paid services, data uploads or memory hooks. Use legal and financial tools only within authorized, professionally reviewed workflows. Keep spec-kit first.
+
+## December 2026 toolkit extension (#45–70)
+
+### Pinned upstream skill installation
+
+The two new skill packs contain 18 distinct full upstream skill folders, including license texts and supporting assets/scripts. Their source revisions and each Git blob SHA are recorded in [toolbox-new-skills.json](toolbox-new-skills.json). These files are downloaded into the user skill directory, not republished in this repository. The installer performs no package installs, hook changes, cloud uploads, rendering, API connections or execution of upstream scripts; verify dependencies and review relevant scripts before first use. License and runtime restrictions still apply.
+
+```bash
+python3 scripts/install-new-toolkit-skills.py
+python3 scripts/install-new-toolkit-skills.py --install --dest "$HOME/.agents/skills"
+python3 scripts/install-new-toolkit-skills.py --verify-installed --dest "$HOME/.agents/skills"
+```
+
+Start a fresh Codex session after installation. If you use a different writable user skill directory, supply it with `--dest`. A connector-retrieved verified Git-blob cache may be supplied with `--blob-cache`; every file is checked against its pin. The installer refuses differing existing skill folders and verifies complete staging before activation.
+
+- Anthropic: `$pptx`, `$pdf`, `$docx`, `$webapp-testing`, `$xlsx`, `$mcp-builder`, `$canvas-design`, `$web-artifacts-builder`. Existing `$frontend-design` (#38) is unchanged; Codex's native `$skill-creator` is not duplicated. The full upstream pack may reference Claude-specific paths and commands, so adapt to the current environment rather than assuming they exist.
+- iArt: `$animated-infographic`, `$animation-principles`, `$chart-animation`, `$explainer-video`, `$javascript-animation`, `$lower-thirds`, `$motion-art-direction`, `$remotion-video`, `$repo-launch-video`, `$talking-head-b-roll`. Prefer the selected existing media workflow and original/authorized assets. No external transcription or rendering service unless explicitly approved.
+- Existing Humanizer (#24) and HyperFrames (#28) are not duplicated. Reuse #24's pinned installer for Humanizer and #38 for Frontend Design if missing on a machine; HyperFrames continues to require runtime review.
+
+### Original reusable standards
+
+The five skill folders (#56–60) are maintained here. Install them using the toolkit's existing sync workflow:
+
+```bash
+./scripts/install-skills.sh intentional-ui-review cinematic-game-rendering production-performance-gate launch-security-gate mobile-edge-case-qa
+```
+
+On a system where only a writable Codex skill directory is available, copy these five directories into that directory only if they are absent or already identical. Use the design and rendering skills when relevant, and the performance, security and mobile-edge-case skills before an actual launch. Record evidence and mark untested controls as untested; don't treat these lists as certification or permission to change production.
+
+### Applications and hosted services
+
+[toolbox-additions-2026-12.json](toolbox-additions-2026-12.json) records source pins, modes and limitations for all 26 new catalog entries. RAEA and RSCode are desktop applications; the cloud executor is not the user's desktop. Last30Days includes optional session/cookie handling; keep this disabled pending separate review. Postiz, TrendRadar, Popost, OpenShorts and ScrapeCreators have separate runtime/API/account requirements. IG Skill's source identity is ambiguous, so its candidate repositories are recorded but not activated. Hosted tools #61–70 are references, not installed accounts; free tiers, quotas and pricing can change. No accounts, payment details, browser cookies, secrets, client records or learner data are connected or uploaded by this update. Use low-cost local/native approaches first and seek approval before services, credentials, spending or publishing.

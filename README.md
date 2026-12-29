@@ -1,6 +1,6 @@
 # Skills
 
-[Project toolbox](TOOLBOX.md) · 44 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
+[Project toolbox](TOOLBOX.md) · 70 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
 
 Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
@@ -24,6 +24,10 @@ Resources #19–23 add Anti-Algorithm, Scrolltide AI Studio, Visualize, Shorts S
 ## Reviewed development tools
 
 Resources #24–44 are listed in the [reviewed toolbox](TOOLBOX.md#reviewed-development-toolbox). Run `python3 scripts/install-reviewed-dev-skills.py --install` to install seven selected Codex skill folders from pinned sources. Run `--verify-installed` to check their file hashes. Other tools are catalogued for separate connection or review, not automatically installed.
+
+## December 2026 toolkit extension
+
+Resources #45–70 include two full upstream skill packs, five original engineering standards, desktop/runtime candidates and hosted-service references. See [setup](TOOLBOX.md#december-2026-toolkit-extension-4570). To copy the 18 pinned new upstream skill folders into Codex, run `python3 scripts/install-new-toolkit-skills.py --install --dest "$HOME/.agents/skills"`; verify with `--verify-installed --dest "$HOME/.agents/skills"`. See the setup section for the original skill sync command and separate runtime boundaries.
 
 ## Available Skills
 

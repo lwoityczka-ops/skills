@@ -1,0 +1,2345 @@
+{
+  "schema": 1,
+  "skills": [
+    {
+      "name": "animated-infographic",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animated-infographic/README.md",
+          "target": "README.md",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animated-infographic/references/sequenced-infographic.md",
+          "target": "references/sequenced-infographic.md",
+          "sha": "a2cf85fe24622cac3bea81c392f3defa291c1350",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animated-infographic/scripts/contact-sheet.sh",
+          "target": "scripts/contact-sheet.sh",
+          "sha": "d0032c4d920b8e3369898bb754f96c8ed8afe0d9",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/animated-infographic/scripts/probe-mp4.sh",
+          "target": "scripts/probe-mp4.sh",
+          "sha": "5e9d0b3ea4ed5cf8d3471ea2f9c6159276a09273",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/animated-infographic/scripts/README.md",
+          "target": "scripts/README.md",
+          "sha": "3b0a78352725fab6bba6f4969abe4f29ef6f5487",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animated-infographic/scripts/seek-shot.sh",
+          "target": "scripts/seek-shot.sh",
+          "sha": "2020ad13d269aa5b41708ee02d7eabc40b9c3a2d",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/animated-infographic/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "2668695d48331ddba3bc98e18bae6fcff27fa1ea",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "animation-principles",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animation-principles/README.md",
+          "target": "README.md",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animation-principles/references/easing-curves.md",
+          "target": "references/easing-curves.md",
+          "sha": "84834be6ab67d861d48d4ed9a52b9e58c34ac59e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animation-principles/references/easing-graph-editor.md",
+          "target": "references/easing-graph-editor.md",
+          "sha": "63eee854bdee2ff3562db17fe7a623c5faca7ca5",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animation-principles/references/twelve-principles.md",
+          "target": "references/twelve-principles.md",
+          "sha": "164824364d8bb3f763fea0faabfb7acd0d844f54",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animation-principles/scripts/contact-sheet.sh",
+          "target": "scripts/contact-sheet.sh",
+          "sha": "d0032c4d920b8e3369898bb754f96c8ed8afe0d9",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/animation-principles/scripts/probe-mp4.sh",
+          "target": "scripts/probe-mp4.sh",
+          "sha": "5e9d0b3ea4ed5cf8d3471ea2f9c6159276a09273",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/animation-principles/scripts/README.md",
+          "target": "scripts/README.md",
+          "sha": "3b0a78352725fab6bba6f4969abe4f29ef6f5487",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/animation-principles/scripts/seek-shot.sh",
+          "target": "scripts/seek-shot.sh",
+          "sha": "2020ad13d269aa5b41708ee02d7eabc40b9c3a2d",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/animation-principles/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "7234e0e4f64d4fbfb67eb56626b379c3a2eb584f",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "canvas-design",
+      "repo": "anthropics/skills",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "files": [
+        {
+          "path": "skills/canvas-design/canvas-fonts/ArsenalSC-OFL.txt",
+          "target": "canvas-fonts/ArsenalSC-OFL.txt",
+          "sha": "1dad6ca6de2b041ef35c0f5009239ede4567e1f4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf",
+          "target": "canvas-fonts/ArsenalSC-Regular.ttf",
+          "sha": "fe5409b22e6b22a0ce80c65bdbb333d7d96e7a6a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/BigShoulders-Bold.ttf",
+          "target": "canvas-fonts/BigShoulders-Bold.ttf",
+          "sha": "fc5f8fddee4c9e5810b1ab0e518a69acee3d2c50",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/BigShoulders-OFL.txt",
+          "target": "canvas-fonts/BigShoulders-OFL.txt",
+          "sha": "b220280e780d0b52a1efb259f44f332cfa9dcab4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/BigShoulders-Regular.ttf",
+          "target": "canvas-fonts/BigShoulders-Regular.ttf",
+          "sha": "de8308ce32f3d6759e491dcdce37f65f538d6ac7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Boldonse-OFL.txt",
+          "target": "canvas-fonts/Boldonse-OFL.txt",
+          "sha": "1890cb1c226f32e581a9ca30cb06e01f2d251168",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Boldonse-Regular.ttf",
+          "target": "canvas-fonts/Boldonse-Regular.ttf",
+          "sha": "43fa30affce39b3649e6e94122fbe17cc5536dd2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/BricolageGrotesque-Bold.ttf",
+          "target": "canvas-fonts/BricolageGrotesque-Bold.ttf",
+          "sha": "f3b1deda1c594859a1f5197644142f73e2a85868",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/BricolageGrotesque-OFL.txt",
+          "target": "canvas-fonts/BricolageGrotesque-OFL.txt",
+          "sha": "fc2b2167c3ccc6fa6f41ab38cb5bde9b3b808769",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/BricolageGrotesque-Regular.ttf",
+          "target": "canvas-fonts/BricolageGrotesque-Regular.ttf",
+          "sha": "0674ae3e4fc8c3f7baa53dbb582dd420ea73f224",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf",
+          "target": "canvas-fonts/CrimsonPro-Bold.ttf",
+          "sha": "58730fb4c7b999b46537d613ab629b8e465251ad",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf",
+          "target": "canvas-fonts/CrimsonPro-Italic.ttf",
+          "sha": "786a1bd66d38006d94a7cb96db1f93a2f439b08e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/CrimsonPro-OFL.txt",
+          "target": "canvas-fonts/CrimsonPro-OFL.txt",
+          "sha": "f976fdc910257e3de8f4b24475963edb81b6ba46",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf",
+          "target": "canvas-fonts/CrimsonPro-Regular.ttf",
+          "sha": "f5666b9beb8fb808ee56e78726a5b754e67d1ae7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/DMMono-OFL.txt",
+          "target": "canvas-fonts/DMMono-OFL.txt",
+          "sha": "5b17f0c628c0a76ceb057e1b44d0112ab9a63ad2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/DMMono-Regular.ttf",
+          "target": "canvas-fonts/DMMono-Regular.ttf",
+          "sha": "7efe813da72c7b1c0294cae782e88f262ecb75be",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/EricaOne-OFL.txt",
+          "target": "canvas-fonts/EricaOne-OFL.txt",
+          "sha": "490d012017f42bee136a3d3cb0d79ef9c3ba4561",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/EricaOne-Regular.ttf",
+          "target": "canvas-fonts/EricaOne-Regular.ttf",
+          "sha": "8bd91d11773f5b035a9e6b6d1bab2e59b08051e3",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/GeistMono-Bold.ttf",
+          "target": "canvas-fonts/GeistMono-Bold.ttf",
+          "sha": "736ff7c3b1483081322cacc7c64e0995b52d8af6",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/GeistMono-OFL.txt",
+          "target": "canvas-fonts/GeistMono-OFL.txt",
+          "sha": "679a685a2343079632b0dd836fecb7cefbea6f0d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/GeistMono-Regular.ttf",
+          "target": "canvas-fonts/GeistMono-Regular.ttf",
+          "sha": "1a30262ab749ea7a56aedd91410d8be3787db548",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Gloock-OFL.txt",
+          "target": "canvas-fonts/Gloock-OFL.txt",
+          "sha": "363acd33d9e37e60b9941229448244b6a2d22461",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Gloock-Regular.ttf",
+          "target": "canvas-fonts/Gloock-Regular.ttf",
+          "sha": "3e58c4e455cc143e9b02d05fdcb054fac62ed7ab",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf",
+          "target": "canvas-fonts/IBMPlexMono-Bold.ttf",
+          "sha": "247979caeb26c286a33cfd33234188d370c1c0ff",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-OFL.txt",
+          "target": "canvas-fonts/IBMPlexMono-OFL.txt",
+          "sha": "e423b74780b16934a073769bd147d46479ceb8b2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf",
+          "target": "canvas-fonts/IBMPlexMono-Regular.ttf",
+          "sha": "601ae945ebe1a717ac3ab7ed393288975da83b32",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf",
+          "target": "canvas-fonts/IBMPlexSerif-Bold.ttf",
+          "sha": "78f6e500de7faaec05bbbc60ccfc81083440b1c8",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+          "target": "canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+          "sha": "369b89d261b2d6d186e46b49a5b1959d9e95b5d4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf",
+          "target": "canvas-fonts/IBMPlexSerif-Italic.ttf",
+          "sha": "a4d859a77f0e52e36bf699cf55469c31a4664c18",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf",
+          "target": "canvas-fonts/IBMPlexSerif-Regular.ttf",
+          "sha": "35f454ceac6b101ea3f9bed9f57a68a61519b401",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/InstrumentSans-Bold.ttf",
+          "target": "canvas-fonts/InstrumentSans-Bold.ttf",
+          "sha": "f602dcef23bb96d8d2f5c74c595ecf400c5ec722",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/InstrumentSans-BoldItalic.ttf",
+          "target": "canvas-fonts/InstrumentSans-BoldItalic.ttf",
+          "sha": "122b27305b6de88f6946bb171c055bd428124fc3",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/InstrumentSans-Italic.ttf",
+          "target": "canvas-fonts/InstrumentSans-Italic.ttf",
+          "sha": "4b98fb8dd753453f6e355a6dd1d4f483961c4017",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/InstrumentSans-OFL.txt",
+          "target": "canvas-fonts/InstrumentSans-OFL.txt",
+          "sha": "4bb99142f612dfaa0053377934b47e466800b20e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/InstrumentSans-Regular.ttf",
+          "target": "canvas-fonts/InstrumentSans-Regular.ttf",
+          "sha": "14c6113cdd3abcfa360f8d27bb42034aa91accc0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/InstrumentSerif-Italic.ttf",
+          "target": "canvas-fonts/InstrumentSerif-Italic.ttf",
+          "sha": "8fa958d9baf94bdf86c45d5340dc2ba171e2eb2c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/InstrumentSerif-Regular.ttf",
+          "target": "canvas-fonts/InstrumentSerif-Regular.ttf",
+          "sha": "976303184a522174d92bc8d1a82d7960850a94b0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Italiana-OFL.txt",
+          "target": "canvas-fonts/Italiana-OFL.txt",
+          "sha": "ba8af215bb486cc7f3f9acfa5df895d5ba2d89ae",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Italiana-Regular.ttf",
+          "target": "canvas-fonts/Italiana-Regular.ttf",
+          "sha": "a9b828c0f308eaf07a172cbf2aae823e0f762210",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf",
+          "target": "canvas-fonts/JetBrainsMono-Bold.ttf",
+          "sha": "1926c804b95bcd44835689b0ddf1ac10d0b7a805",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-OFL.txt",
+          "target": "canvas-fonts/JetBrainsMono-OFL.txt",
+          "sha": "5ceee0025da23d2cd5fd14b28569708a8db4db2b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf",
+          "target": "canvas-fonts/JetBrainsMono-Regular.ttf",
+          "sha": "436c982ff3209357305892181e61565d1e01d439",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Jura-Light.ttf",
+          "target": "canvas-fonts/Jura-Light.ttf",
+          "sha": "dffbb3397409ebc91d53f4c4b29b7988c26a49f6",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Jura-Medium.ttf",
+          "target": "canvas-fonts/Jura-Medium.ttf",
+          "sha": "4bf91a33951b960e4d579eb2e57cce624e4aec0a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Jura-OFL.txt",
+          "target": "canvas-fonts/Jura-OFL.txt",
+          "sha": "64ad4c67d29fb44d037a400881c3c7a3d227cacf",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/LibreBaskerville-OFL.txt",
+          "target": "canvas-fonts/LibreBaskerville-OFL.txt",
+          "sha": "8c531fa56848a48577f9aa3b3e8051f3682e87f4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf",
+          "target": "canvas-fonts/LibreBaskerville-Regular.ttf",
+          "sha": "c1abc2645f623b8ab8d71724df32746b1aa627aa",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-Bold.ttf",
+          "target": "canvas-fonts/Lora-Bold.ttf",
+          "sha": "edae21eb689cda1c1a7b7b1a69277b3c01112a4c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf",
+          "target": "canvas-fonts/Lora-BoldItalic.ttf",
+          "sha": "12dea8c6f5f3af6c7e066b9c6ae5c8b33741e45e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-Italic.ttf",
+          "target": "canvas-fonts/Lora-Italic.ttf",
+          "sha": "e24b69b26b0e14a48fdbb65fd29db51ce1e95aad",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-OFL.txt",
+          "target": "canvas-fonts/Lora-OFL.txt",
+          "sha": "4cf1b950d308edaee72401989e45410ea99e76a4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-Regular.ttf",
+          "target": "canvas-fonts/Lora-Regular.ttf",
+          "sha": "dc751db00dc171fc19737d9da800d7a583bb2c6d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/NationalPark-Bold.ttf",
+          "target": "canvas-fonts/NationalPark-Bold.ttf",
+          "sha": "f4d7c021b6e0edd88bb152d8cee73154efa086c1",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/NationalPark-OFL.txt",
+          "target": "canvas-fonts/NationalPark-OFL.txt",
+          "sha": "f4ec3fba915df6e072b72fed691f1032d440544d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/NationalPark-Regular.ttf",
+          "target": "canvas-fonts/NationalPark-Regular.ttf",
+          "sha": "e4cbfbf5eb9569b2f0bcfe2f55ea1625123fc14c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/NothingYouCouldDo-OFL.txt",
+          "target": "canvas-fonts/NothingYouCouldDo-OFL.txt",
+          "sha": "c81eccdee9a75cebdd400cc39ff5a0bb7bd1eaa3",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/NothingYouCouldDo-Regular.ttf",
+          "target": "canvas-fonts/NothingYouCouldDo-Regular.ttf",
+          "sha": "b086bced91e7b587e8cbe5d7e13e3363e18bc812",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Outfit-Bold.ttf",
+          "target": "canvas-fonts/Outfit-Bold.ttf",
+          "sha": "f9f2f72afdee8011d61048072576ceee2f95ea60",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Outfit-OFL.txt",
+          "target": "canvas-fonts/Outfit-OFL.txt",
+          "sha": "fd0cb995c0cadfa28394e7f9b88b7e43c783b453",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Outfit-Regular.ttf",
+          "target": "canvas-fonts/Outfit-Regular.ttf",
+          "sha": "3939ab246e0736f7283a571a458db274088ed7b6",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/PixelifySans-Medium.ttf",
+          "target": "canvas-fonts/PixelifySans-Medium.ttf",
+          "sha": "95cd372534b533c9cb7ce35b782f0623ecb4de00",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/PixelifySans-OFL.txt",
+          "target": "canvas-fonts/PixelifySans-OFL.txt",
+          "sha": "b02d1b6767c0cd44a3a3afeddef03778f10e6ad2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/PoiretOne-OFL.txt",
+          "target": "canvas-fonts/PoiretOne-OFL.txt",
+          "sha": "607bdad3fd41bf7915b74271cd4c67f3319c00e6",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/PoiretOne-Regular.ttf",
+          "target": "canvas-fonts/PoiretOne-Regular.ttf",
+          "sha": "b339511b02ea2c25722c8c975e7018e8efcaa217",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/RedHatMono-Bold.ttf",
+          "target": "canvas-fonts/RedHatMono-Bold.ttf",
+          "sha": "a6e3cf157ad71c0620620c9da48a8c8d0ca26cdf",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/RedHatMono-OFL.txt",
+          "target": "canvas-fonts/RedHatMono-OFL.txt",
+          "sha": "16cf394bb1bd5100686703ebc4a3772a568e0e6a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/RedHatMono-Regular.ttf",
+          "target": "canvas-fonts/RedHatMono-Regular.ttf",
+          "sha": "3bf6a698bbb3ab2caefdd2cd0456fc08b35ecf1d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Silkscreen-OFL.txt",
+          "target": "canvas-fonts/Silkscreen-OFL.txt",
+          "sha": "a1fe7d5fbe4182d1071a23f8a8c46b9766eec81c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Silkscreen-Regular.ttf",
+          "target": "canvas-fonts/Silkscreen-Regular.ttf",
+          "sha": "8abaa7c500d4555073f9e303ec2e5e343d3b8f3f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/SmoochSans-Medium.ttf",
+          "target": "canvas-fonts/SmoochSans-Medium.ttf",
+          "sha": "0af9ead07bc2b95a691a63c72d328595b93183a0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/SmoochSans-OFL.txt",
+          "target": "canvas-fonts/SmoochSans-OFL.txt",
+          "sha": "4c2f033ac0e041f61d88d255c4bb02ee28b6f3cb",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Tektur-Medium.ttf",
+          "target": "canvas-fonts/Tektur-Medium.ttf",
+          "sha": "34fc797195169923bad8e76181d60ae02019fef0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Tektur-OFL.txt",
+          "target": "canvas-fonts/Tektur-OFL.txt",
+          "sha": "2cad55f1b2d239571560773c92801166cb2be635",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Tektur-Regular.ttf",
+          "target": "canvas-fonts/Tektur-Regular.ttf",
+          "sha": "f280fba407441453779b16f7021a286219421486",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf",
+          "target": "canvas-fonts/WorkSans-Bold.ttf",
+          "sha": "5c97989292020632435b96e6622c74b1f1c6e5cd",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf",
+          "target": "canvas-fonts/WorkSans-BoldItalic.ttf",
+          "sha": "54418b8a6303d1b0cd6b6a206ca3014eba71bc3a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf",
+          "target": "canvas-fonts/WorkSans-Italic.ttf",
+          "sha": "40529b68f7784c96872fa7ed9bfb46d72bf699e2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-OFL.txt",
+          "target": "canvas-fonts/WorkSans-OFL.txt",
+          "sha": "070f3416c4767c3396120b5942627f6d3d5bab10",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+          "target": "canvas-fonts/WorkSans-Regular.ttf",
+          "sha": "d24586cc0336949d49a1c2bf3fb3b306c47b431e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/YoungSerif-OFL.txt",
+          "target": "canvas-fonts/YoungSerif-OFL.txt",
+          "sha": "f09443cbe4dfca41153edf6f9dd8fd63138a24b3",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+          "target": "canvas-fonts/YoungSerif-Regular.ttf",
+          "sha": "f454fbedd4c8b00833d17fffa1f89acb5149b02c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/canvas-design/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "9f63fee82de84cd4230e1d0e322247b61eb4c94c",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "chart-animation",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/chart-animation/README.md",
+          "target": "README.md",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/chart-animation/references/bar-chart-race.md",
+          "target": "references/bar-chart-race.md",
+          "sha": "6f52295dfb895915b9da86bcedd2a722571cf572",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/chart-animation/references/data-pipeline.md",
+          "target": "references/data-pipeline.md",
+          "sha": "48ca4597c623f5bf6ec19bf3fdf389821e87035b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/chart-animation/scripts/contact-sheet.sh",
+          "target": "scripts/contact-sheet.sh",
+          "sha": "d0032c4d920b8e3369898bb754f96c8ed8afe0d9",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/chart-animation/scripts/probe-mp4.sh",
+          "target": "scripts/probe-mp4.sh",
+          "sha": "5e9d0b3ea4ed5cf8d3471ea2f9c6159276a09273",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/chart-animation/scripts/README.md",
+          "target": "scripts/README.md",
+          "sha": "3b0a78352725fab6bba6f4969abe4f29ef6f5487",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/chart-animation/scripts/seek-shot.sh",
+          "target": "scripts/seek-shot.sh",
+          "sha": "2020ad13d269aa5b41708ee02d7eabc40b9c3a2d",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/chart-animation/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "bd282fb901e5e79ffb30925b966ab055e2caec2f",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "docx",
+      "repo": "anthropics/skills",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "files": [
+        {
+          "path": "skills/docx/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/__init__.py",
+          "target": "scripts/__init__.py",
+          "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/docx/scripts/accept_changes.py",
+          "target": "scripts/accept_changes.py",
+          "sha": "8e363161915d3720409bb8b6ef9bc4ade33b64e4",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/docx/scripts/comment.py",
+          "target": "scripts/comment.py",
+          "sha": "46ed5f52eb639934a8ead383976eecc2a6867fa7",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/docx/scripts/merge_runs.py",
+          "target": "scripts/merge_runs.py",
+          "sha": "4c7c1bf261b1ec3febe4112e30f46c2aa9f4a141",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/docx/scripts/office/helpers/__init__.py",
+          "target": "scripts/office/helpers/__init__.py",
+          "sha": "4902e2ad85e6789b71d7d944bc8e16d978f8cb6e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/helpers/pptx_chart.py",
+          "target": "scripts/office/helpers/pptx_chart.py",
+          "sha": "0e86aed6ed60c248001c7fa007f1ac4bb498d65f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/helpers/pptx_slide.py",
+          "target": "scripts/office/helpers/pptx_slide.py",
+          "sha": "55274b837847f0b918dcf5cc692b775f06723f0a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/helpers/pptx_theme.py",
+          "target": "scripts/office/helpers/pptx_theme.py",
+          "sha": "84466201cf22ca237cd640c80a08e9e2cabcce90",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "sha": "56497467120b52b742756379959d4b2536be6df7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "sha": "dd079e603f5770176212776a1d565b108875cf64",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/mce/mc.xsd",
+          "target": "scripts/office/schemas/mce/mc.xsd",
+          "sha": "ef725457cf39116672e285d021be69b7ad022574",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/microsoft/wml-2010.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2010.xsd",
+          "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/microsoft/wml-2012.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2012.xsd",
+          "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/microsoft/wml-2018.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2018.xsd",
+          "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/soffice.py",
+          "target": "scripts/office/soffice.py",
+          "sha": "59b18d91ba8dfc523fbc436d8aebceb2ddb2af9d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/validate.py",
+          "target": "scripts/office/validate.py",
+          "sha": "cdd6a91e0bc95f00e339a046517c78a586691330",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/docx/scripts/office/validators/__init__.py",
+          "target": "scripts/office/validators/__init__.py",
+          "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/validators/base.py",
+          "target": "scripts/office/validators/base.py",
+          "sha": "04d6169c1cb489dc94aa78ece22e60ee5911b854",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/validators/docx.py",
+          "target": "scripts/office/validators/docx.py",
+          "sha": "2acdaf4ef4e5ec84c7191dadf9eeb73b00a81cc2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/validators/pptx.py",
+          "target": "scripts/office/validators/pptx.py",
+          "sha": "bb06b825e3dad82c3859243f294a963868d7dc8f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/office/validators/redlining.py",
+          "target": "scripts/office/validators/redlining.py",
+          "sha": "4406912e654dca3fc1869dc6bdd7099ac6573041",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/templates/comments.xml",
+          "target": "scripts/templates/comments.xml",
+          "sha": "cd01a7d7155f9a78cf3d11470e2ce2b5ccdac640",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/templates/commentsExtended.xml",
+          "target": "scripts/templates/commentsExtended.xml",
+          "sha": "411003cc485356c560e29687ca359d64cd89d4b4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/templates/commentsExtensible.xml",
+          "target": "scripts/templates/commentsExtensible.xml",
+          "sha": "f5572d710826dd7a1f455af7487e2157ef01ada0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/templates/commentsIds.xml",
+          "target": "scripts/templates/commentsIds.xml",
+          "sha": "32f1629f2a8bb9aafebb0699349d0d799edce9f3",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/scripts/templates/people.xml",
+          "target": "scripts/templates/people.xml",
+          "sha": "3803d2de0faa635687a48947b52ab98b9655f631",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/docx/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "a95379e1bb058bbca8c51edbd30de4d31ae4785b",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "explainer-video",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/explainer-video/README.md",
+          "target": "README.md",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/explainer-video/references/script-to-screen-workflow.md",
+          "target": "references/script-to-screen-workflow.md",
+          "sha": "e40103ef0197a1bab583bd16185891bae60c8b85",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/explainer-video/scripts/contact-sheet.sh",
+          "target": "scripts/contact-sheet.sh",
+          "sha": "d0032c4d920b8e3369898bb754f96c8ed8afe0d9",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/explainer-video/scripts/probe-mp4.sh",
+          "target": "scripts/probe-mp4.sh",
+          "sha": "5e9d0b3ea4ed5cf8d3471ea2f9c6159276a09273",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/explainer-video/scripts/README.md",
+          "target": "scripts/README.md",
+          "sha": "3b0a78352725fab6bba6f4969abe4f29ef6f5487",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/explainer-video/scripts/seek-shot.sh",
+          "target": "scripts/seek-shot.sh",
+          "sha": "2020ad13d269aa5b41708ee02d7eabc40b9c3a2d",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/explainer-video/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "aa8e69cbccf25bb52673aec88100359ba8cbf709",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "javascript-animation",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/references/character.md",
+          "target": "references/character.md",
+          "sha": "d3d08573f4ba49021079f39acd15ac191220451e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/references/forms.md",
+          "target": "references/forms.md",
+          "sha": "b69c39131f2fcaabfbc2340a33e4714e4447a76d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/references/qc.md",
+          "target": "references/qc.md",
+          "sha": "f894df567278a082bcdbfbd52cb78da87febbef1",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/references/storyboard.md",
+          "target": "references/storyboard.md",
+          "sha": "60b93afe3f695217afd332aa949e0e2d83abe512",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/references/techniques.md",
+          "target": "references/techniques.md",
+          "sha": "a39422b5f0eaac0d2fba7e6adb994e8539c36926",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/scripts/asset-audit.mjs",
+          "target": "scripts/asset-audit.mjs",
+          "sha": "8d6a4748cb5fd0e51a12deedb885d5c445541b01",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/scripts/layout-check.mjs",
+          "target": "scripts/layout-check.mjs",
+          "sha": "522ebacdf1023df0f9c8627ef143674d490ca4df",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/scripts/render.mjs",
+          "target": "scripts/render.mjs",
+          "sha": "7d9bdc4a48671bfffcb3ef987d82699c8af7c023",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "9310e10962b55e2987986283b3a5d7f60bf35ece",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/javascript-animation/templates/starter.html",
+          "target": "templates/starter.html",
+          "sha": "8703adfc360e293581b2abba9c0a5921a581f142",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "lower-thirds",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/lower-thirds/references/delivery.md",
+          "target": "references/delivery.md",
+          "sha": "8057048c47177068402bcf3d3b898e2bc9b24756",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/lower-thirds/scripts/render.mjs",
+          "target": "scripts/render.mjs",
+          "sha": "38c94f5649c5f283b097401fe18475aa7d98eaaa",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/lower-thirds/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "4496f062375c94de1cac9970ed505aa13e6fc149",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/lower-thirds/templates/lower-third.html",
+          "target": "templates/lower-third.html",
+          "sha": "541abc360e714c327e452123d04666c147da72e8",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "mcp-builder",
+      "repo": "anthropics/skills",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "files": [
+        {
+          "path": "skills/mcp-builder/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/reference/evaluation.md",
+          "target": "reference/evaluation.md",
+          "sha": "87e9bb78840fac113d93b4a27ab5b229a18cf226",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/reference/mcp_best_practices.md",
+          "target": "reference/mcp_best_practices.md",
+          "sha": "b9d343cc3ae89b1fc139dae96bdb2b7e29ba3648",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/reference/node_mcp_server_v2.md",
+          "target": "reference/node_mcp_server_v2.md",
+          "sha": "5d61f896d9707c8797c33ac8ac03c5aebf9b163f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/reference/node_mcp_server.md",
+          "target": "reference/node_mcp_server.md",
+          "sha": "738ec1fb8b1a41661b0bb5d32a26234a14c4e3f0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/reference/python_mcp_server.md",
+          "target": "reference/python_mcp_server.md",
+          "sha": "cf7ec996d2e6e3655bc75ff6902738d03a37334e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/scripts/connections.py",
+          "target": "scripts/connections.py",
+          "sha": "ffcd0da3fbe1539320d022017ae83b61a9587a5c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/scripts/evaluation.py",
+          "target": "scripts/evaluation.py",
+          "sha": "41778569c45a458e0eea839b8917692ad65be2d5",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/scripts/example_evaluation.xml",
+          "target": "scripts/example_evaluation.xml",
+          "sha": "41e4459b5af861e61f1ca87d2f8f5ab5543dc054",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/scripts/requirements.txt",
+          "target": "scripts/requirements.txt",
+          "sha": "e73e5d1e356edafadb9dc9243e6f300f2c5529b3",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/mcp-builder/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "d61a9056202a0f8b2d064c896e62f415c45b1bf1",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "motion-art-direction",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/motion-art-direction/README.md",
+          "target": "README.md",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/motion-art-direction/references/direction-playbook.md",
+          "target": "references/direction-playbook.md",
+          "sha": "bd6bd03c525d672a8ba9b34c525cc6aba2e15b08",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/motion-art-direction/scripts/contact-sheet.sh",
+          "target": "scripts/contact-sheet.sh",
+          "sha": "d0032c4d920b8e3369898bb754f96c8ed8afe0d9",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/motion-art-direction/scripts/probe-mp4.sh",
+          "target": "scripts/probe-mp4.sh",
+          "sha": "5e9d0b3ea4ed5cf8d3471ea2f9c6159276a09273",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/motion-art-direction/scripts/README.md",
+          "target": "scripts/README.md",
+          "sha": "3b0a78352725fab6bba6f4969abe4f29ef6f5487",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/motion-art-direction/scripts/seek-shot.sh",
+          "target": "scripts/seek-shot.sh",
+          "sha": "2020ad13d269aa5b41708ee02d7eabc40b9c3a2d",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/motion-art-direction/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "70c5f92e106c0a2180f958488a4de245005f1f7e",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "pdf",
+      "repo": "anthropics/skills",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "files": [
+        {
+          "path": "skills/pdf/FORMS.md",
+          "target": "FORMS.md",
+          "sha": "13493857340a31c41970faf407327b57b0aac8e1",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/REFERENCE.md",
+          "target": "REFERENCE.md",
+          "sha": "7748e376a0f174cb36738599268c30227ebe1f3c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/scripts/check_bounding_boxes.py",
+          "target": "scripts/check_bounding_boxes.py",
+          "sha": "2cc5e348f359b7aa7179e6a26772dacfdbbeba53",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/scripts/check_fillable_fields.py",
+          "target": "scripts/check_fillable_fields.py",
+          "sha": "36dfb9513e2f54e051820b58c3cdd1f09bc6ff37",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/scripts/convert_pdf_to_images.py",
+          "target": "scripts/convert_pdf_to_images.py",
+          "sha": "7939cef56c1220dd9dd0d04ec9594b2fe089ee74",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/scripts/create_validation_image.py",
+          "target": "scripts/create_validation_image.py",
+          "sha": "10eadd8124b1f94f9b1a78708c2d947a3f6773e7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/scripts/extract_form_field_info.py",
+          "target": "scripts/extract_form_field_info.py",
+          "sha": "64cd4703a4af80bf6abe16f4c3065d8abd55d173",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/scripts/extract_form_structure.py",
+          "target": "scripts/extract_form_structure.py",
+          "sha": "f219e7d5b5e30616b2259abb924253afd0240aee",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/pdf/scripts/fill_fillable_fields.py",
+          "target": "scripts/fill_fillable_fields.py",
+          "sha": "51c2600f3895723cac15ec3ffcd8a482e42f95d7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/scripts/fill_pdf_form_with_annotations.py",
+          "target": "scripts/fill_pdf_form_with_annotations.py",
+          "sha": "b430069fd016cff11560d0f2b95c63074736e5e4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pdf/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "pptx",
+      "repo": "anthropics/skills",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "files": [
+        {
+          "path": "skills/pptx/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/__init__.py",
+          "target": "scripts/__init__.py",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/add_slide.py",
+          "target": "scripts/add_slide.py",
+          "sha": "9b418bceb49ef063d8f32d4b98a364de669588d2",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/pptx/scripts/apply_theme.js",
+          "target": "scripts/apply_theme.js",
+          "sha": "ea6e45a11ca11a4ce64dd1c1dcd7335ca746831e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/clean.py",
+          "target": "scripts/clean.py",
+          "sha": "551dd23192f6eae8e79d4b59b08a3cd9d10feadd",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/pptx/scripts/office/helpers/__init__.py",
+          "target": "scripts/office/helpers/__init__.py",
+          "sha": "4902e2ad85e6789b71d7d944bc8e16d978f8cb6e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/helpers/pptx_chart.py",
+          "target": "scripts/office/helpers/pptx_chart.py",
+          "sha": "0e86aed6ed60c248001c7fa007f1ac4bb498d65f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/helpers/pptx_slide.py",
+          "target": "scripts/office/helpers/pptx_slide.py",
+          "sha": "55274b837847f0b918dcf5cc692b775f06723f0a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/helpers/pptx_theme.py",
+          "target": "scripts/office/helpers/pptx_theme.py",
+          "sha": "84466201cf22ca237cd640c80a08e9e2cabcce90",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "sha": "56497467120b52b742756379959d4b2536be6df7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "sha": "dd079e603f5770176212776a1d565b108875cf64",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/mce/mc.xsd",
+          "target": "scripts/office/schemas/mce/mc.xsd",
+          "sha": "ef725457cf39116672e285d021be69b7ad022574",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/microsoft/wml-2010.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2010.xsd",
+          "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/microsoft/wml-2012.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2012.xsd",
+          "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/microsoft/wml-2018.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2018.xsd",
+          "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/soffice.py",
+          "target": "scripts/office/soffice.py",
+          "sha": "59b18d91ba8dfc523fbc436d8aebceb2ddb2af9d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/validate.py",
+          "target": "scripts/office/validate.py",
+          "sha": "cdd6a91e0bc95f00e339a046517c78a586691330",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/pptx/scripts/office/validators/__init__.py",
+          "target": "scripts/office/validators/__init__.py",
+          "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/validators/base.py",
+          "target": "scripts/office/validators/base.py",
+          "sha": "04d6169c1cb489dc94aa78ece22e60ee5911b854",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/validators/docx.py",
+          "target": "scripts/office/validators/docx.py",
+          "sha": "2acdaf4ef4e5ec84c7191dadf9eeb73b00a81cc2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/validators/pptx.py",
+          "target": "scripts/office/validators/pptx.py",
+          "sha": "bb06b825e3dad82c3859243f294a963868d7dc8f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/office/validators/redlining.py",
+          "target": "scripts/office/validators/redlining.py",
+          "sha": "4406912e654dca3fc1869dc6bdd7099ac6573041",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/pptx/scripts/slide_text.py",
+          "target": "scripts/slide_text.py",
+          "sha": "c583efabc4fc3e5d3b4d569fe9e5ca77d8dc5249",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/pptx/scripts/thumbnail.py",
+          "target": "scripts/thumbnail.py",
+          "sha": "d49cac0e1a138fd0cbf46dece32b0da153cdc4f7",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/pptx/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "6857031b6d9942039b9fe1871887910e8f5c5ff5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "remotion-video",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/remotion-video/README.md",
+          "target": "README.md",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/remotion-video/references/api-and-patterns.md",
+          "target": "references/api-and-patterns.md",
+          "sha": "f203255a2758603b5a1800c5aacbed313c8c3dc9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/remotion-video/scripts/contact-sheet.sh",
+          "target": "scripts/contact-sheet.sh",
+          "sha": "d0032c4d920b8e3369898bb754f96c8ed8afe0d9",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/remotion-video/scripts/probe-mp4.sh",
+          "target": "scripts/probe-mp4.sh",
+          "sha": "5e9d0b3ea4ed5cf8d3471ea2f9c6159276a09273",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/remotion-video/scripts/README.md",
+          "target": "scripts/README.md",
+          "sha": "3b0a78352725fab6bba6f4969abe4f29ef6f5487",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/remotion-video/scripts/seek-shot.sh",
+          "target": "scripts/seek-shot.sh",
+          "sha": "2020ad13d269aa5b41708ee02d7eabc40b9c3a2d",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/remotion-video/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "1a333ee11fe8cf8149d9e1a5aed72faa9f57c962",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "repo-launch-video",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/repo-launch-video/scripts/contact-sheet.sh",
+          "target": "scripts/contact-sheet.sh",
+          "sha": "d0032c4d920b8e3369898bb754f96c8ed8afe0d9",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/repo-launch-video/scripts/probe-mp4.sh",
+          "target": "scripts/probe-mp4.sh",
+          "sha": "5e9d0b3ea4ed5cf8d3471ea2f9c6159276a09273",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/repo-launch-video/scripts/README.md",
+          "target": "scripts/README.md",
+          "sha": "3b0a78352725fab6bba6f4969abe4f29ef6f5487",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/repo-launch-video/scripts/seek-shot.sh",
+          "target": "scripts/seek-shot.sh",
+          "sha": "2020ad13d269aa5b41708ee02d7eabc40b9c3a2d",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/repo-launch-video/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "ad61d7c3831fe3fe1d1ef20c20cb1183495f9012",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "talking-head-b-roll",
+      "repo": "iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "files": [
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/talking-head-b-roll/scripts/compare-timing.py",
+          "target": "scripts/compare-timing.py",
+          "sha": "dc65d4eb6626716841b33dddb8b5891018717a87",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/talking-head-b-roll/scripts/render.mjs",
+          "target": "scripts/render.mjs",
+          "sha": "86ad3336337e9414bfa18c738029009446e41c9b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/talking-head-b-roll/scripts/timing.test.mjs",
+          "target": "scripts/timing.test.mjs",
+          "sha": "bc607995a9d65ce37818d30fbd2c95ff9f9e85e0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/talking-head-b-roll/scripts/transcribe.mjs",
+          "target": "scripts/transcribe.mjs",
+          "sha": "07f3ef0623a57f40296a5f21aa9abf7decac86df",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/talking-head-b-roll/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "ef963b56a29c3af7c819ac8c9cc25e2a9546a150",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/talking-head-b-roll/templates/b-roll.html",
+          "target": "templates/b-roll.html",
+          "sha": "192260b0c2b8936b79d401439ce8d1962c42c8cb",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "web-artifacts-builder",
+      "repo": "anthropics/skills",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "files": [
+        {
+          "path": "skills/web-artifacts-builder/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/web-artifacts-builder/scripts/bundle-artifact.sh",
+          "target": "scripts/bundle-artifact.sh",
+          "sha": "c13d229e0523623a23f979771ccf99ac149c8bfb",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/web-artifacts-builder/scripts/init-artifact.sh",
+          "target": "scripts/init-artifact.sh",
+          "sha": "7d1022d88bec529f00ef385e10ed6084601d710b",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/web-artifacts-builder/scripts/shadcn-components.tar.gz",
+          "target": "scripts/shadcn-components.tar.gz",
+          "sha": "cdbe7cdd1e724a7c9840387e17a6a7f26d3477e1",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/web-artifacts-builder/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "8b39b19f259b4216ecb07574741dd8eaa9863a07",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "webapp-testing",
+      "repo": "anthropics/skills",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "files": [
+        {
+          "path": "skills/webapp-testing/examples/console_logging.py",
+          "target": "examples/console_logging.py",
+          "sha": "9329b5e232ed53d944bfe95e750070117d31b9ab",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/webapp-testing/examples/element_discovery.py",
+          "target": "examples/element_discovery.py",
+          "sha": "917ba72f52421a1b324f93ae8e38af72010a87b9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/webapp-testing/examples/static_html_automation.py",
+          "target": "examples/static_html_automation.py",
+          "sha": "90bbedcc08cdb345c74fb938ebad02c0baf56603",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/webapp-testing/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/webapp-testing/scripts/with_server.py",
+          "target": "scripts/with_server.py",
+          "sha": "431f2eba16b268b7f3e2ae4daae9db41c0289b6d",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/webapp-testing/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "xlsx",
+      "repo": "anthropics/skills",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "files": [
+        {
+          "path": "skills/xlsx/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/helpers/__init__.py",
+          "target": "scripts/office/helpers/__init__.py",
+          "sha": "4902e2ad85e6789b71d7d944bc8e16d978f8cb6e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/helpers/pptx_chart.py",
+          "target": "scripts/office/helpers/pptx_chart.py",
+          "sha": "0e86aed6ed60c248001c7fa007f1ac4bb498d65f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/helpers/pptx_slide.py",
+          "target": "scripts/office/helpers/pptx_slide.py",
+          "sha": "55274b837847f0b918dcf5cc692b775f06723f0a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/helpers/pptx_theme.py",
+          "target": "scripts/office/helpers/pptx_theme.py",
+          "sha": "84466201cf22ca237cd640c80a08e9e2cabcce90",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "target": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "sha": "56497467120b52b742756379959d4b2536be6df7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "sha": "dd079e603f5770176212776a1d565b108875cf64",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "target": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/mce/mc.xsd",
+          "target": "scripts/office/schemas/mce/mc.xsd",
+          "sha": "ef725457cf39116672e285d021be69b7ad022574",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-2010.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2010.xsd",
+          "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-2012.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2012.xsd",
+          "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-2018.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-2018.xsd",
+          "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "target": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/soffice.py",
+          "target": "scripts/office/soffice.py",
+          "sha": "59b18d91ba8dfc523fbc436d8aebceb2ddb2af9d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/validate.py",
+          "target": "scripts/office/validate.py",
+          "sha": "cdd6a91e0bc95f00e339a046517c78a586691330",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/validators/__init__.py",
+          "target": "scripts/office/validators/__init__.py",
+          "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/validators/base.py",
+          "target": "scripts/office/validators/base.py",
+          "sha": "04d6169c1cb489dc94aa78ece22e60ee5911b854",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/validators/docx.py",
+          "target": "scripts/office/validators/docx.py",
+          "sha": "2acdaf4ef4e5ec84c7191dadf9eeb73b00a81cc2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/validators/pptx.py",
+          "target": "scripts/office/validators/pptx.py",
+          "sha": "bb06b825e3dad82c3859243f294a963868d7dc8f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/office/validators/redlining.py",
+          "target": "scripts/office/validators/redlining.py",
+          "sha": "4406912e654dca3fc1869dc6bdd7099ac6573041",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/xlsx/scripts/recalc.py",
+          "target": "scripts/recalc.py",
+          "sha": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd",
+          "mode": "100755"
+        },
+        {
+          "path": "skills/xlsx/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "419ecd344b776826107eef93a9727af3772cb755",
+          "mode": "100644"
+        }
+      ]
+    }
+  ]
+}

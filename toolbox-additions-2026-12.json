@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "date": "2026-12-29",
+  "entries": [
+    {
+      "number": 45,
+      "name": "Anthropic Agent Skills",
+      "url": "https://github.com/anthropics/skills",
+      "mode": "skill-pack",
+      "revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "notes": "8 new official document/design/development skill folders; skill-creator already native; frontend-design remains #38."
+    },
+    {
+      "number": 46,
+      "name": "iArt Motion Skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "mode": "skill-pack",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "notes": "10 pinned motion and video skill folders; runtime dependencies and optional cloud transcription are separate."
+    },
+    {
+      "number": 47,
+      "name": "RAEA",
+      "url": "https://github.com/shinyobjectz/raea",
+      "mode": "desktop-review",
+      "revision": "5f761ae65c7e409565887e58dceea9791af5322e",
+      "notes": "GPU-powered React/TypeScript rendering engine for original videos, motion, 3D and games. Desktop/GPU install requires a compatible device and license review."
+    },
+    {
+      "number": 48,
+      "name": "RSCode",
+      "url": "https://github.com/rokartur/rscode",
+      "mode": "desktop-review",
+      "revision": "e0d1cd90f5580949dc6d87cfa80fe01b75707e6e",
+      "notes": "Rust-based code editor; optional desktop editor, do not replace existing editor or import secrets automatically."
+    },
+    {
+      "number": 49,
+      "name": "Last30Days",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "mode": "runtime-review",
+      "revision": "9e8da8e096b8c15d1e93406d649b7ca80a78f94c",
+      "notes": "Recent-topic research; runtime handles browser cookies and optional authenticated sources. Keep disabled until separate privacy/runtime review."
+    },
+    {
+      "number": 50,
+      "name": "Postiz",
+      "url": "https://github.com/gitroomhq/postiz-app",
+      "mode": "runtime-review",
+      "revision": "98ecd968a473e115efb10d8a50e6c1e87008d327",
+      "notes": "Social scheduling platform; evaluate local hosting/cost and account permissions separately; draft-only until approval."
+    },
+    {
+      "number": 51,
+      "name": "IG Skill (identity pending)",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "mode": "identity-pending",
+      "revision": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+      "notes": "Likely match from screenshot; another matching name is https://github.com/psabbagh/ig-skills. Confirm exact source before activation; draft-only, no automated engagement."
+    },
+    {
+      "number": 52,
+      "name": "TrendRadar",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "mode": "runtime-review",
+      "revision": "a0bf3b4e759b1cc60b0605126548309b46d5700f",
+      "notes": "RSS/news topic monitoring; self-hosting, APIs and notification integrations require separate review."
+    },
+    {
+      "number": 53,
+      "name": "Popost",
+      "url": "https://github.com/PopostAI/popost",
+      "mode": "runtime-review",
+      "revision": "eadc28228124122c3bc3c85da22847267170aca7",
+      "notes": "Social content planning/remaking tool; restrict use to original, licensed or user-owned material. No reproduction of protected assets or music."
+    },
+    {
+      "number": 54,
+      "name": "OpenShorts",
+      "url": "https://github.com/mutonby/openshorts",
+      "mode": "runtime-review",
+      "revision": "781fcb03fa85dbf924b8efd539c620c9974987a1",
+      "notes": "Self-hosted video clip generator; assess GPU/CPU, provider costs and permissions; no automatic posting."
+    },
+    {
+      "number": 55,
+      "name": "ScrapeCreators Social Media Research Skills",
+      "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "mode": "api-review",
+      "revision": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "notes": "Likely match to Research/SC screenshot logo; requires separate API key, provider terms, cost and public-data review."
+    },
+    {
+      "number": 56,
+      "name": "Intentional UI review",
+      "url": "./intentional-ui-review/",
+      "mode": "local-skill",
+      "notes": "21 context-dependent design-quality signals, authentic content and accessibility."
+    },
+    {
+      "number": 57,
+      "name": "Cinematic game rendering",
+      "url": "./cinematic-game-rendering/",
+      "mode": "local-skill",
+      "notes": "Six visual-fidelity passes with GPU performance verification."
+    },
+    {
+      "number": 58,
+      "name": "Production performance gate",
+      "url": "./production-performance-gate/",
+      "mode": "local-skill",
+      "notes": "Five pre-launch performance checks, staging baselines and cost controls."
+    },
+    {
+      "number": 59,
+      "name": "Launch security gate",
+      "url": "./launch-security-gate/",
+      "mode": "local-skill",
+      "notes": "18 baseline controls plus evidence-based access, privacy and incident readiness checks."
+    },
+    {
+      "number": 60,
+      "name": "Mobile edge-case QA",
+      "url": "./mobile-edge-case-qa/",
+      "mode": "local-skill",
+      "notes": "19 practical negative-path and cross-device scenarios."
+    },
+    {
+      "number": 61,
+      "name": "HyperWrite",
+      "url": "https://www.hyperwriteai.com/",
+      "mode": "service-reference",
+      "notes": "Hosted writing assistant; public/non-sensitive inputs only."
+    },
+    {
+      "number": 62,
+      "name": "ResearchRabbit",
+      "url": "https://www.researchrabbit.ai/",
+      "mode": "service-reference",
+      "notes": "Literature discovery and citation-network research; validate cited papers."
+    },
+    {
+      "number": 63,
+      "name": "Liner",
+      "url": "https://getliner.com/",
+      "mode": "service-reference",
+      "notes": "Hosted search and research assistant; verify claims against source documents."
+    },
+    {
+      "number": 64,
+      "name": "AskYourPDF",
+      "url": "https://askyourpdf.com/",
+      "mode": "service-reference",
+      "notes": "Document question answering; no private files uploaded without authorization."
+    },
+    {
+      "number": 65,
+      "name": "Dreamina",
+      "url": "https://dreamina.capcut.com/",
+      "mode": "service-reference",
+      "notes": "Image/video creation service; use original or authorized material."
+    },
+    {
+      "number": 66,
+      "name": "OpusClip",
+      "url": "https://www.opus.pro/",
+      "mode": "service-reference",
+      "notes": "Video clipping; use owned/licensed footage; no automatic posting."
+    },
+    {
+      "number": 67,
+      "name": "NaturalReader",
+      "url": "https://www.naturalreaders.com/",
+      "mode": "service-reference",
+      "notes": "Text-to-speech; verify applicable commercial or educational license."
+    },
+    {
+      "number": 68,
+      "name": "Prezi",
+      "url": "https://prezi.com/",
+      "mode": "service-reference",
+      "notes": "Presentation platform; review account and export requirements."
+    },
+    {
+      "number": 69,
+      "name": "Turbo AI",
+      "url": "https://www.turbo.ai/",
+      "mode": "service-reference",
+      "notes": "Study notes, quizzes and flashcards; no learner, client or employee data uploads without authorization."
+    },
+    {
+      "number": 70,
+      "name": "Venice AI",
+      "url": "https://venice.ai/",
+      "mode": "service-reference",
+      "notes": "Hosted AI assistant; provider processing and tier choices require privacy review; no confidential data or unrestricted model policy overrides."
+    }
+  ],
+  "duplicates": [
+    {
+      "name": "humanizer",
+      "existing_entry": 24
+    },
+    {
+      "name": "hyperframes",
+      "existing_entry": 28
+    },
+    {
+      "name": "frontend-design",
+      "existing_entry": 38
+    },
+    {
+      "name": "skill-creator",
+      "existing": "Codex native system skill"
+    }
+  ]
+}
