@@ -29,6 +29,27 @@ Start every new project with spec-kit before using any other resource.
 21. [Visualize](https://github.com/Aaryan1524/Visualize) — interactive technical and educational visualizations; [Codex setup](#creative-skill-suite-in-codex)
 22. [Shorts Studio Skills (formerly Claude Shorts)](https://github.com/fahniazz/shorts-studio-skills) — short-form video, animation and captions; [Codex setup](#creative-skill-suite-in-codex)
 23. [Sprite Stacking (ply2d)](https://github.com/danielwh2/ply2d) — rotatable 2.5D pixel-art and sprite stacks; [Codex setup](#creative-skill-suite-in-codex)
+24. [humanizer](https://github.com/blader/humanizer) — Selected skill installer. [Setup and safeguards](#reviewed-development-toolbox)
+25. [notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) — Archived; disabled. [Setup and safeguards](#reviewed-development-toolbox)
+26. [ai-second-brain](https://github.com/charlie947/ai-second-brain) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
+27. [claude-seo](https://github.com/AgriciDaniel/claude-seo) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
+28. [hyperframes](https://github.com/heygen-com/hyperframes) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
+29. [social-media-skills](https://github.com/charlie947/social-media-skills) — Selected subset installer. [Setup and safeguards](#reviewed-development-toolbox)
+30. [antfu-skills](https://github.com/antfu/skills) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
+31. [claude-mem](https://github.com/thedotmack/claude-mem) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
+32. [context7](https://github.com/upstash/context7) — Native plugin connection required. [Setup and safeguards](#reviewed-development-toolbox)
+33. [firecrawl](https://github.com/firecrawl/firecrawl-mcp-server) — Native plugin connection required. [Setup and safeguards](#reviewed-development-toolbox)
+34. [playwright-mcp](https://github.com/microsoft/playwright-mcp) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
+35. [repomix](https://github.com/yamadashy/repomix) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
+36. [karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — Selected skill installer. [Setup and safeguards](#reviewed-development-toolbox)
+37. [ccusage](https://github.com/ccusage/ccusage) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
+38. [frontend-design](https://github.com/anthropics/claude-plugins-official) — Selected skill installer. [Setup and safeguards](#reviewed-development-toolbox)
+39. [superpowers](https://github.com/obra/superpowers) — Native plugin connection required. [Setup and safeguards](#reviewed-development-toolbox)
+40. [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
+41. [marketingskills](https://github.com/coreyhaines31/marketingskills) — Selected subset installer. [Setup and safeguards](#reviewed-development-toolbox)
+42. [claude-skills](https://github.com/alirezarezvani/claude-skills) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
+43. [claude-for-legal](https://github.com/anthropics/claude-for-legal) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
+44. [financial-services](https://github.com/anthropics/financial-services) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
 
 Use #11’s `/spec` workflow for additional specification review and #13 for execution when needed.
 
@@ -83,3 +104,19 @@ bash scripts/install-creative-skills-codex.sh --with-visualize-deps
 After spec-kit, select only the relevant skill. Anti-Algorithm helps challenge generic designs; MotionSites and Scrolltide are alternatives for carefully chosen original motion design. Visualize supports explanatory simulations; the Shorts and Sprite Stacking tools support original video/game assets. Use original or authorized assets; do not reproduce proprietary products or identities, games or copyrighted music. Redistribute no restricted Scrolltide template collections.
 
 The installer copies source to `~/.agents/skills` and the Shorts voxel engine source to `~/.local/share/shorts-studio-skills/engines/minecraft`. It does not overwrite differing installs, configure Claude-only hooks, download Minecraft assets, install browsers, register optional MCPs, or run renderers. Check the upstream READMEs for project-specific browser, Python, Remotion, ffmpeg, and rendering dependencies. Visualize requires Node 24+; Shorts and ply2d require Node 20+ for their tooling. Restart Codex after installation.
+
+## Reviewed development toolbox
+
+Resources #24–44 are individually pinned in [toolbox-dev-tools.json](toolbox-dev-tools.json), including their modes, restrictions, and verified file hashes for the seven selected text skills. Catalog inclusion is not installation or endorsement of every capability.
+
+On a Codex machine with Python 3 and Git, use:
+
+```bash
+python3 scripts/install-reviewed-dev-skills.py
+python3 scripts/install-reviewed-dev-skills.py --install
+python3 scripts/install-reviewed-dev-skills.py --verify-installed
+````
+
+Restart Codex to use `$humanizer`, `$karpathy-guidelines`, `$frontend-design`, `$copywriting`, `$hook-generator`, `$post-writer`, and `$voice-builder`. These are selected skills from five sources, not the complete marketing or social media packs. The installer copies only pinned, hash-checked skill text and associated source documentation; it does not execute upstream scripts, install packages, start workers, or activate MCP servers. It refuses differing existing installations. Keep TLS verification enabled; do not bypass network or certificate failures.
+
+Superpowers, Context7 and Firecrawl should be connected separately via a compatible native plugin or explicitly reviewed configuration. NotebookLM's listed skill is archived and remains disabled. Other tools require independent compatibility, license, privacy and runtime review before activation. Do not grant access to confidential records, credentials, browser profiles, organizational accounts or exports just to install a tool. No automatic outreach, paid services, data uploads or memory hooks. Use legal and financial tools only within authorized, professionally reviewed workflows. Keep spec-kit first.
