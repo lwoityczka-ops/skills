@@ -1,6 +1,6 @@
 # Skills
 
-[Project toolbox](TOOLBOX.md) · 70 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
+[Project toolbox](TOOLBOX.md) · 84 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
 
 Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
@@ -28,6 +28,10 @@ Resources #24–44 are listed in the [reviewed toolbox](TOOLBOX.md#reviewed-deve
 ## December 2026 toolkit extension
 
 Resources #45–70 include two full upstream skill packs, five original engineering standards, desktop/runtime candidates and hosted-service references. See [setup](TOOLBOX.md#december-2026-toolkit-extension-4570). To copy the 18 pinned new upstream skill folders into Codex, run `python3 scripts/install-new-toolkit-skills.py --install --dest "$HOME/.agents/skills"`; verify with `--verify-installed --dest "$HOME/.agents/skills"`. See the setup section for the original skill sync command and separate runtime boundaries.
+
+## Social Media Studio
+
+Resources #71–84 extend the toolkit with a complete original content workflow. See the [studio operating guide](social-media-studio/references/workflow.md) and install ten selected skills with `python3 scripts/install-social-studio.py --install`. Verify with `python3 scripts/install-social-studio.py --verify-installed`. The local demo can render silent stick-figure and original block-world videos, build a draft review pack and analyze comparable aggregate metrics. No social accounts are connected or posts published.
 
 ## Available Skills
 

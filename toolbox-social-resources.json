@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "date": "2026-12-29",
+  "entries": [
+    {
+      "number": 71,
+      "name": "Social Media Studio",
+      "url": "./social-media-studio/",
+      "notes": "Maintained end-to-end draft-first workflow and tested local production, review and analytics CLI.",
+      "mode": "local-skill"
+    },
+    {
+      "number": 72,
+      "name": "Audience Trend Intelligence",
+      "url": "./audience-trend-intelligence/",
+      "notes": "Dated public evidence, topic signals, source validation and original hypotheses.",
+      "mode": "local-skill"
+    },
+    {
+      "number": 73,
+      "name": "Original Short Video",
+      "url": "./original-short-video/",
+      "notes": "Original stick-figure and distinct geometric block-world visual storytelling; local renderer.",
+      "mode": "local-skill"
+    },
+    {
+      "number": 74,
+      "name": "Social Release Gate",
+      "url": "./social-release-gate/",
+      "notes": "Batch quality, rights, truthfulness, target account, disclosure and authorized handoff.",
+      "mode": "local-skill"
+    },
+    {
+      "number": 75,
+      "name": "Social Performance Loop",
+      "url": "./social-performance-loop/",
+      "notes": "Comparable observations, retention/share/save metrics and next experiments.",
+      "mode": "local-skill"
+    },
+    {
+      "number": 76,
+      "name": "FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "notes": "Local video encoding/probing; tested by the studio via installed FFmpeg. Check build licenses.",
+      "mode": "local-runtime-verified",
+      "revision": "418710a43725676053ad5fb4d288f588cac4c449"
+    },
+    {
+      "number": 77,
+      "name": "Remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "notes": "React-based programmatic video; already addressed by iArt skills #46. This is the official runtime source, not a second skill install; verify license and dependency cost.",
+      "mode": "runtime-review",
+      "revision": "a39ac8c098da83ef18c293290681a3b9c93e225c"
+    },
+    {
+      "number": 78,
+      "name": "Manim Community",
+      "url": "https://github.com/ManimCommunity/manim",
+      "notes": "Code-driven educational animations and diagrams; optional rendering dependencies.",
+      "mode": "runtime-review",
+      "revision": "bbadfa379f950c8b6ec6155a8c99267328772098"
+    },
+    {
+      "number": 79,
+      "name": "Blender",
+      "url": "https://github.com/blender/blender",
+      "notes": "Original 3D rigs, animation, cameras and lighting. Available in current executor but not installed/configured by this update.",
+      "mode": "runtime-present-not-tested",
+      "revision": "dbd83865b3a3fb69d382a1c37dbde521e6517ac1"
+    },
+    {
+      "number": 80,
+      "name": "Pencil2D",
+      "url": "https://github.com/Pencil2D/pencil",
+      "notes": "Hand-drawn 2D animation; optional desktop installation.",
+      "mode": "desktop-review",
+      "revision": "2816b1e5f91ba4a9845ad125925de5d2efc076ee"
+    },
+    {
+      "number": 81,
+      "name": "Faster-Whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "notes": "Local transcription for authorized audio/footage; model/disk/compute and privacy review.",
+      "mode": "runtime-review",
+      "revision": "619594221564e7928c830db85773aa407a047dcc"
+    },
+    {
+      "number": 82,
+      "name": "Piper",
+      "url": "https://github.com/OHF-Voice/piper1-gpl",
+      "notes": "Local text-to-speech option; runtime and each voice's license/authorization must be verified; do not clone a person without consent.",
+      "mode": "runtime-review",
+      "revision": "30dbae43de808be99772ec9b5563dde1b3cec483"
+    },
+    {
+      "number": 83,
+      "name": "n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "notes": "Optional approved workflow orchestration when the local-first process needs scheduling/integrations; license, hosting, credential and platform approval review.",
+      "mode": "runtime-review",
+      "revision": "9550e1f5eaaca650bf832b12960c0dc93c75627c"
+    },
+    {
+      "number": 84,
+      "name": "Metabase",
+      "url": "https://github.com/metabase/metabase",
+      "notes": "Optional aggregate analytics dashboard, evaluate only after reporting volume justifies a separate service.",
+      "mode": "runtime-review",
+      "revision": "2add8b6efe8dddd228e6c1e6d726803844492a64"
+    }
+  ],
+  "existing_expansion": {
+    "number": 41,
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "47035bbd89c1b472dc54c011189d234d68e9c234",
+    "skills": [
+      "ab-testing",
+      "analytics",
+      "content-strategy",
+      "social",
+      "video"
+    ]
+  },
+  "source_workflow": [
+    8,
+    22,
+    24,
+    28,
+    29,
+    41,
+    46,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "constraints": "No account integrations, publishing, scheduler, cloud spend or external uploads by installation."
+}

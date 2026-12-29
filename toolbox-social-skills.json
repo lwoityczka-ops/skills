@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "skills": [
+    {
+      "name": "ab-testing",
+      "repo": "coreyhaines31/marketingskills",
+      "revision": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "files": [
+        {
+          "path": "skills/ab-testing/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "ca1746a81763ad6dfa73569f9eb6cee2f3ebb5f8",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/ab-testing/evals/evals.json",
+          "target": "evals/evals.json",
+          "sha": "d3c8371460bf0925d318724062a07f32e94ae40c",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/ab-testing/references/sample-size-guide.md",
+          "target": "references/sample-size-guide.md",
+          "sha": "a39b5bda9445fe557a76947242ad6564b90363f7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/ab-testing/references/test-templates.md",
+          "target": "references/test-templates.md",
+          "sha": "1c517d889a30dff6d21c71f2ee765e97ed4c56da",
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "analytics",
+      "repo": "coreyhaines31/marketingskills",
+      "revision": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "files": [
+        {
+          "path": "skills/analytics/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "f517baf8122c75877fca3a48c4b3f84f05854cf9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/analytics/evals/evals.json",
+          "target": "evals/evals.json",
+          "sha": "820c0386c23edf96137c5fb393d21dcf218cb867",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/analytics/references/event-library.md",
+          "target": "references/event-library.md",
+          "sha": "376f182dfc7f9be6daee5bd570af90656c3025e4",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/analytics/references/ga4-implementation.md",
+          "target": "references/ga4-implementation.md",
+          "sha": "22df98805b49bc3db77c49723a0a63620448a0de",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/analytics/references/gtm-implementation.md",
+          "target": "references/gtm-implementation.md",
+          "sha": "42e2a81d1f70a7949d036b047a555b4e0352f77e",
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "content-strategy",
+      "repo": "coreyhaines31/marketingskills",
+      "revision": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "files": [
+        {
+          "path": "skills/content-strategy/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "f873648acbc2a1fafabb2ed73bdbffe0d9ab21c7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/content-strategy/evals/evals.json",
+          "target": "evals/evals.json",
+          "sha": "23310228166d5b0bf579299c40e9a5e4b33d5779",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/content-strategy/references/content-distribution.md",
+          "target": "references/content-distribution.md",
+          "sha": "6f4a3c38a15e9949727ebcf621f0054710a02a83",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/content-strategy/references/headless-cms.md",
+          "target": "references/headless-cms.md",
+          "sha": "2e0eb602e862afc7df8bcd80a96ef5c2bdb1bd44",
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "repo": "coreyhaines31/marketingskills",
+      "revision": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "files": [
+        {
+          "path": "skills/social/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "c552ce1ad653ae46daa143add7493028dcc62e29",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/evals/evals.json",
+          "target": "evals/evals.json",
+          "sha": "e01bedd340988f8e52658714c806869fb7bfab87",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/carousel-frameworks.md",
+          "target": "references/carousel-frameworks.md",
+          "sha": "0243efa4d5572b119030284baa2a9809a3cb0521",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/chinese-platforms.md",
+          "target": "references/chinese-platforms.md",
+          "sha": "91b9104edfaf11d0d1d3e9715c72a4297f090cd9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/listening-sources-template.md",
+          "target": "references/listening-sources-template.md",
+          "sha": "24dd42f855291135fbdf723f26658a44632545b8",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/listening.md",
+          "target": "references/listening.md",
+          "sha": "7d78458f9ab28c6115b53231763a9cc3289bda28",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/platform-limits.md",
+          "target": "references/platform-limits.md",
+          "sha": "b75ab1c6d79f591a22ccf8fad7af2d2c3de10456",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/platforms.md",
+          "target": "references/platforms.md",
+          "sha": "ed4408a0e601a234bf51632b631a07f1ac83c715",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/post-templates.md",
+          "target": "references/post-templates.md",
+          "sha": "10be33fe2104b3b984902deaa285d89963e18702",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/reverse-engineering.md",
+          "target": "references/reverse-engineering.md",
+          "sha": "6d6b8f9d8a497fbefd9ab17f5a4d281c7035edf9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/ship-post.md",
+          "target": "references/ship-post.md",
+          "sha": "6e9818ebe4ed2d6ea4b4f1c75e5ccd51f21e4fb2",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/short-form-video.md",
+          "target": "references/short-form-video.md",
+          "sha": "ffa6c24b873c572a392649daa2e8fb3f42c28273",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/social/references/x-algorithm.md",
+          "target": "references/x-algorithm.md",
+          "sha": "af6aef741f893d644ec4d56617c1f8ace3ee82c1",
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "name": "video",
+      "repo": "coreyhaines31/marketingskills",
+      "revision": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "files": [
+        {
+          "path": "skills/video/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "fdc31549a8b813d3da7f9a61ab5fbf3851174a85",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/video/evals/evals.json",
+          "target": "evals/evals.json",
+          "sha": "33100dd8d5504e5dcb222daf389596f5fc57e83d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/video/references/ai-video-prompting.md",
+          "target": "references/ai-video-prompting.md",
+          "sha": "49304d8e5e4b2a6fbcc6e9a3ebc0e2824dff189d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/video/references/code-rendered-product-films.md",
+          "target": "references/code-rendered-product-films.md",
+          "sha": "0d4c6fc15e28f1ff1a4840efc4c2eda3c64291c9",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/video/references/edit-anatomy.md",
+          "target": "references/edit-anatomy.md",
+          "sha": "301212d82fd2c8d82ec00e987803cab4973e3892",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/video/references/product-demo-recording.md",
+          "target": "references/product-demo-recording.md",
+          "sha": "62541691f6c0ee19e076f9c8b80181d18412e714",
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+          "mode": "100644"
+        }
+      ]
+    }
+  ]
+}

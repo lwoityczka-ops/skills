@@ -1,0 +1,61 @@
+{
+  "id": "career-small-experiment",
+  "brand": "Independent career exploration pilot",
+  "audience": "Teenagers and career explorers; parent/teacher-friendly",
+  "objective": "Encourage low-stakes exploration rather than pressure to decide immediately",
+  "language": "en-ZA",
+  "topic": "Career clarity through experimentation",
+  "hook": "Waiting for the perfect career?",
+  "fictional": true,
+  "rights": {
+    "visuals": "Original code-drawn figures and generic props",
+    "audio": "Silent; no music or narration",
+    "external_assets": []
+  },
+  "claims": [],
+  "ai_disclosure": "Original illustrative animation prepared with AI assistance; no realistic impersonation. Confirm platform disclosure settings before publication.",
+  "commercial": false,
+  "scenes": [
+    {
+      "action": "dilemma",
+      "text": "Waiting for the perfect career?",
+      "seconds": 4
+    },
+    {
+      "action": "try",
+      "text": "Try one small experiment.",
+      "seconds": 4
+    },
+    {
+      "action": "reflect",
+      "text": "Notice what gives you energy.",
+      "seconds": 4
+    },
+    {
+      "action": "resolve",
+      "text": "Choose your next step.",
+      "seconds": 4
+    }
+  ],
+  "platforms": {
+    "instagram": {
+      "account": "TO BE SELECTED",
+      "caption": "You don't need to decide your entire future today. Try one small, safe activity that interests you. What did you enjoy? What would you try next? #CareerExploration #LearningByDoing"
+    },
+    "tiktok": {
+      "account": "TO BE SELECTED",
+      "caption": "Stuck choosing a career? Start with one small experiment. What would you try? #CareerExploration"
+    },
+    "youtube-shorts": {
+      "account": "TO BE SELECTED",
+      "caption": "Career clarity starts with one small experiment. Try something, reflect, then take your next step."
+    },
+    "linkedin": {
+      "account": "TO BE SELECTED",
+      "caption": "One useful career guidance principle is to make exploration practical. Encourage young people to try a small activity, reflect on what they enjoyed and identify their next step. A single exercise does not determine a career."
+    }
+  },
+  "scheduled_at": null,
+  "data_classification": "public-safe-fictional",
+  "series_label": "Career exploration"
+}

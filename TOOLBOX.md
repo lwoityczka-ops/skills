@@ -46,7 +46,7 @@ Start every new project with spec-kit before using any other resource.
 38. [frontend-design](https://github.com/anthropics/claude-plugins-official) — Selected skill installer. [Setup and safeguards](#reviewed-development-toolbox)
 39. [superpowers](https://github.com/obra/superpowers) — Native plugin connection required. [Setup and safeguards](#reviewed-development-toolbox)
 40. [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
-41. [marketingskills](https://github.com/coreyhaines31/marketingskills) — Selected subset installer. [Setup and safeguards](#reviewed-development-toolbox)
+41. [marketingskills](https://github.com/coreyhaines31/marketingskills) — Selected subset installer; five additional pinned skills for the Social Media Studio. [Setup and safeguards](#reviewed-development-toolbox)
 42. [claude-skills](https://github.com/alirezarezvani/claude-skills) — Separate runtime/security review. [Setup and safeguards](#reviewed-development-toolbox)
 43. [claude-for-legal](https://github.com/anthropics/claude-for-legal) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
 44. [financial-services](https://github.com/anthropics/financial-services) — Claude-specific review; not activated. [Setup and safeguards](#reviewed-development-toolbox)
@@ -76,6 +76,20 @@ Start every new project with spec-kit before using any other resource.
 68. [Prezi](https://prezi.com/) — Presentation platform; review account and export requirements.
 69. [Turbo AI](https://www.turbo.ai/) — Study notes, quizzes and flashcards; no learner, client or employee data uploads without authorization.
 70. [Venice AI](https://venice.ai/) — Hosted AI assistant; provider processing and tier choices require privacy review; no confidential data or unrestricted model policy overrides.
+71. [Social Media Studio](./social-media-studio/) — Maintained end-to-end draft-first workflow and tested local production, review and analytics CLI.
+72. [Audience Trend Intelligence](./audience-trend-intelligence/) — Dated public evidence, topic signals, source validation and original hypotheses.
+73. [Original Short Video](./original-short-video/) — Original stick-figure and distinct geometric block-world visual storytelling; local renderer.
+74. [Social Release Gate](./social-release-gate/) — Batch quality, rights, truthfulness, target account, disclosure and authorized handoff.
+75. [Social Performance Loop](./social-performance-loop/) — Comparable observations, retention/share/save metrics and next experiments.
+76. [FFmpeg](https://github.com/FFmpeg/FFmpeg) — Local video encoding/probing; tested by the studio via installed FFmpeg. Check build licenses.
+77. [Remotion](https://github.com/remotion-dev/remotion) — React-based programmatic video; already addressed by iArt skills #46. This is the official runtime source, not a second skill install; verify license and dependency cost.
+78. [Manim Community](https://github.com/ManimCommunity/manim) — Code-driven educational animations and diagrams; optional rendering dependencies.
+79. [Blender](https://github.com/blender/blender) — Original 3D rigs, animation, cameras and lighting. Available in current executor but not installed/configured by this update.
+80. [Pencil2D](https://github.com/Pencil2D/pencil) — Hand-drawn 2D animation; optional desktop installation.
+81. [Faster-Whisper](https://github.com/SYSTRAN/faster-whisper) — Local transcription for authorized audio/footage; model/disk/compute and privacy review.
+82. [Piper](https://github.com/OHF-Voice/piper1-gpl) — Local text-to-speech option; runtime and each voice's license/authorization must be verified; do not clone a person without consent.
+83. [n8n](https://github.com/n8n-io/n8n) — Optional approved workflow orchestration when the local-first process needs scheduling/integrations; license, hosting, credential and platform approval review.
+84. [Metabase](https://github.com/metabase/metabase) — Optional aggregate analytics dashboard, evaluate only after reporting volume justifies a separate service.
 
 Use #11’s `/spec` workflow for additional specification review and #13 for execution when needed.
 
@@ -178,3 +192,25 @@ On a system where only a writable Codex skill directory is available, copy these
 ### Applications and hosted services
 
 [toolbox-additions-2026-12.json](toolbox-additions-2026-12.json) records source pins, modes and limitations for all 26 new catalog entries. RAEA and RSCode are desktop applications; the cloud executor is not the user's desktop. Last30Days includes optional session/cookie handling; keep this disabled pending separate review. Postiz, TrendRadar, Popost, OpenShorts and ScrapeCreators have separate runtime/API/account requirements. IG Skill's source identity is ambiguous, so its candidate repositories are recorded but not activated. Hosted tools #61–70 are references, not installed accounts; free tiers, quotas and pricing can change. No accounts, payment details, browser cookies, secrets, client records or learner data are connected or uploaded by this update. Use low-cost local/native approaches first and seek approval before services, credentials, spending or publishing.
+
+## Social Media Studio (#71–84)
+
+The [studio skill](social-media-studio/SKILL.md) routes the existing social-media tools #8, #22, #24, #28–29, #41, #46 and #49–55 into one draft-first workflow. See the [operating guide](social-media-studio/references/workflow.md) for research, storyboards, original vertical video, platform-specific copy, release approval and learning. Use local and native tools first; do not equate a GitHub listing with a free hosted service or activation.
+
+Five maintained skills: `$social-media-studio`, `$audience-trend-intelligence`, `$original-short-video`, `$social-release-gate`, `$social-performance-loop`. In addition #41 is expanded, without duplicating its repository entry, with five official Marketing Skills folders pinned in [toolbox-social-skills.json](toolbox-social-skills.json): `$content-strategy`, `$social`, `$video`, `$analytics`, `$ab-testing`. Source hash checks verify provenance, not runtime safety; review relevant third-party guidance before execution.
+
+```bash
+python3 scripts/install-social-studio.py
+python3 scripts/install-social-studio.py --install
+python3 scripts/install-social-studio.py --verify-installed
+```
+
+For a local test (requires Python, Pillow, FFmpeg and ffprobe; no accounts or API keys):
+```bash
+python3 social-media-studio/scripts/studio.py build --brief social-media-studio/assets/example-brief.json --output ./private-studio-pilot
+python3 social-media-studio/scripts/studio.py verify ./private-studio-pilot
+```
+
+The prototype renders two silent illustrated 9:16 variants, creates platform-specific draft copy, scene timing and a hash-based review pack. A changed content file invalidates approval; the handoff command is local/manual only and does not publish. The sample contains placeholder accounts and cannot be approved. Use the example CSV solely to exercise analytics code (synthetic data). The geometric block mode is original 2.5D illustration, not a copy of Roblox or another proprietary game. For rich 3D, use Blender or another authorized engine and original assets.
+
+[toolbox-social-resources.json](toolbox-social-resources.json) records tool source pins and activation modes. FFmpeg was verified in the available executor; the other runtime entries are references, not new installed services. No social account, paid service, automation runner, API or scheduler has been connected. Reuse the existing Monday LinkedIn drafting task without changing or starting it as part of installation. Actual publishing requires appropriate platform capabilities and explicit account/content authorization.
