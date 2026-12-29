@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "purpose": "Public development toolbox; no private project content, account access, secrets or automatic execution.",
+  "tools": [
+    {
+      "number": 24,
+      "name": "humanizer",
+      "repo": "blader/humanizer",
+      "revision": "897c4c2d4ba6af94e842382c0a1df9fea419e121",
+      "mode": "skill",
+      "notes": "Reviewed standalone English style editing; keep factual claims and citations."
+    },
+    {
+      "number": 25,
+      "name": "notebooklm-skill",
+      "repo": "PleasePrompto/notebooklm-skill",
+      "revision": "c80722d3f27d65e06b6579add201bf69b99101d0",
+      "mode": "disabled",
+      "notes": "Archived upstream; no install or Google session access."
+    },
+    {
+      "number": 26,
+      "name": "ai-second-brain",
+      "repo": "charlie947/ai-second-brain",
+      "revision": "6b14a5282f3fe1cbb6beb45b7a9444adcc0f84ab",
+      "mode": "review-required",
+      "notes": "Depends on personal conversation exports, local vault and optional account connections; isolate from confidential records."
+    },
+    {
+      "number": 27,
+      "name": "claude-seo",
+      "repo": "AgriciDaniel/claude-seo",
+      "revision": "63e1a5905c709e2149f0143d6c29b67892baa140",
+      "mode": "review-required",
+      "notes": "Large SEO plugin and optional tools; select skills individually and review network/data access."
+    },
+    {
+      "number": 28,
+      "name": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "revision": "ffe5b0575bdb924da8acb0cea7967397909d2119",
+      "mode": "review-required",
+      "notes": "Video runtime and rendering dependencies; review license and install separately."
+    },
+    {
+      "number": 29,
+      "name": "social-media-skills",
+      "repo": "charlie947/social-media-skills",
+      "revision": "78e9a012ac8bd2ad3efefce7c5511f4fca572d5b",
+      "mode": "selected-skills",
+      "notes": "Voice Builder, Post Writer and Hook Generator; drafting only, never post or connect accounts automatically."
+    },
+    {
+      "number": 30,
+      "name": "antfu-skills",
+      "repo": "antfu/skills",
+      "revision": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+      "mode": "review-required",
+      "notes": "Select only relevant JavaScript/Vue/Vite/Nuxt instructions; do not install entire ecosystem or change project dependencies."
+    },
+    {
+      "number": 31,
+      "name": "claude-mem",
+      "repo": "thedotmack/claude-mem",
+      "revision": "399e67535c519ba43836933677c1ba7aed86dddf",
+      "mode": "claude-only-review",
+      "notes": "Memory hooks and session capture; keep disabled for private, client or assessment records."
+    },
+    {
+      "number": 32,
+      "name": "context7",
+      "repo": "upstash/context7",
+      "revision": "b7915d6cb5a7862d889c4b28b25bc2051ad3ea83",
+      "mode": "connect",
+      "notes": "Native Context7 plugin available; user must connect. Use public library documentation only."
+    },
+    {
+      "number": 33,
+      "name": "firecrawl",
+      "repo": "firecrawl/firecrawl-mcp-server",
+      "revision": "f743652d78ca4e331f34e49d1e59c2622b47c586",
+      "mode": "connect",
+      "notes": "Native Firecrawl plugin available; user must connect; public pages only, no credentials or private portal data."
+    },
+    {
+      "number": 34,
+      "name": "playwright-mcp",
+      "repo": "microsoft/playwright-mcp",
+      "revision": "75f4181ec2bb2517c8483f28540f4d7805a589e8",
+      "mode": "review-required",
+      "notes": "Browser MCP requires runtime/browser installation; isolated synthetic test profiles only."
+    },
+    {
+      "number": 35,
+      "name": "repomix",
+      "repo": "yamadashy/repomix",
+      "revision": "1b9aa36bcba35f5d751c92e0a80517be3a846561",
+      "mode": "review-required",
+      "notes": "Repository packing CLI; exclude secrets, runtime DB, private records and credentials; no external upload by default."
+    },
+    {
+      "number": 36,
+      "name": "karpathy-skills",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "revision": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+      "mode": "skill",
+      "notes": "Reviewed coding guidelines; upstream source pinned; existing owner fork can be referenced separately."
+    },
+    {
+      "number": 37,
+      "name": "ccusage",
+      "repo": "ccusage/ccusage",
+      "revision": "681d39cad38d2ab5d11bad017c025d33721e7159",
+      "mode": "review-required",
+      "notes": "Usage-log CLI; local metrics only, verify package and never expose session content."
+    },
+    {
+      "number": 38,
+      "name": "frontend-design",
+      "repo": "anthropics/claude-plugins-official",
+      "revision": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "mode": "skill",
+      "notes": "Reviewed official standalone Anthropic skill; no Claude hooks or external design connection."
+    },
+    {
+      "number": 39,
+      "name": "superpowers",
+      "repo": "obra/superpowers",
+      "revision": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "mode": "connect",
+      "notes": "Native Superpowers plugin available; user must connect; avoid overlapping orchestration rules."
+    },
+    {
+      "number": 40,
+      "name": "codex-plugin-cc",
+      "repo": "openai/codex-plugin-cc",
+      "revision": "db52e28f4d9ded852ab3942cea316258ae4ef346",
+      "mode": "claude-only-review",
+      "notes": "OpenAI plugin for using Codex from Claude Code; not needed inside Codex itself."
+    },
+    {
+      "number": 41,
+      "name": "marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "revision": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "mode": "selected-skills",
+      "notes": "Copywriting only; truthful evidence-based copy, no unsupported claims or pressure."
+    },
+    {
+      "number": 42,
+      "name": "claude-skills",
+      "repo": "alirezarezvani/claude-skills",
+      "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "mode": "review-required",
+      "notes": "Large multi-role catalog; choose audited subskills rather than activating everything."
+    },
+    {
+      "number": 43,
+      "name": "claude-for-legal",
+      "repo": "anthropics/claude-for-legal",
+      "revision": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+      "mode": "claude-only-review",
+      "notes": "Professional legal workflow reference, not a guarantee of legal compliance; jurisdictional qualified review and no private-record access."
+    },
+    {
+      "number": 44,
+      "name": "financial-services",
+      "repo": "anthropics/financial-services",
+      "revision": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "mode": "claude-only-review",
+      "notes": "Claude Cowork/Managed Agents reference workflows; no connection to bank, client or financial data without independent authorisation."
+    }
+  ],
+  "selected_skills": [
+    {
+      "source": "humanizer",
+      "name": "humanizer",
+      "repo": "blader/humanizer",
+      "revision": "897c4c2d4ba6af94e842382c0a1df9fea419e121",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "target": "SKILL.md",
+          "sha": "64965f62df71424f22830047a1914f0c228de207"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "625297fb778f32eb39d3a5b97e3e3b611b7304d6"
+        }
+      ]
+    },
+    {
+      "source": "karpathy-skills",
+      "name": "karpathy-guidelines",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "revision": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+      "files": [
+        {
+          "path": "skills/karpathy-guidelines/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "6a62d0441753157ca6ca50479e490c2948033adb"
+        },
+        {
+          "path": "README.md",
+          "target": "README.upstream.md",
+          "sha": "7cf07a786532bebe01c65179c8e2c3a98cc0a09b"
+        }
+      ]
+    },
+    {
+      "source": "frontend-design",
+      "name": "frontend-design",
+      "repo": "anthropics/claude-plugins-official",
+      "revision": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "files": [
+        {
+          "path": "plugins/frontend-design/skills/frontend-design/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "a5333457c414d20d625f307df945842c0952ecc3"
+        },
+        {
+          "path": "plugins/frontend-design/skills/frontend-design/LICENSE.txt",
+          "target": "LICENSE.txt",
+          "sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+        }
+      ]
+    },
+    {
+      "source": "marketingskills",
+      "name": "copywriting",
+      "repo": "coreyhaines31/marketingskills",
+      "revision": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "files": [
+        {
+          "path": "skills/copywriting/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "6a502950696c69d6d264d889c9f78bad044963f6"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf"
+        }
+      ]
+    },
+    {
+      "source": "social-media-skills",
+      "name": "hook-generator",
+      "repo": "charlie947/social-media-skills",
+      "revision": "78e9a012ac8bd2ad3efefce7c5511f4fca572d5b",
+      "files": [
+        {
+          "path": "skills/hook-generator/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "ccfecdc8d30b282ce359dfe96750735b2bae2435"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "82feab771185584190c5050ffc244a22cdd6f4f9"
+        }
+      ]
+    },
+    {
+      "source": "social-media-skills",
+      "name": "post-writer",
+      "repo": "charlie947/social-media-skills",
+      "revision": "78e9a012ac8bd2ad3efefce7c5511f4fca572d5b",
+      "files": [
+        {
+          "path": "skills/post-writer/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "6b3676b470a6c81e4157114f1be2c1253364910b"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "82feab771185584190c5050ffc244a22cdd6f4f9"
+        }
+      ]
+    },
+    {
+      "source": "social-media-skills",
+      "name": "voice-builder",
+      "repo": "charlie947/social-media-skills",
+      "revision": "78e9a012ac8bd2ad3efefce7c5511f4fca572d5b",
+      "files": [
+        {
+          "path": "skills/voice-builder/SKILL.md",
+          "target": "SKILL.md",
+          "sha": "dd49241812fdd260790d2002b4581c95601beb66"
+        },
+        {
+          "path": "skills/voice-builder/references/sample-content.md",
+          "target": "references/sample-content.md",
+          "sha": "f358aa903b38c5c04c45f01caaa9cbc4245f3347"
+        },
+        {
+          "path": "LICENSE",
+          "target": "LICENSE.upstream",
+          "sha": "82feab771185584190c5050ffc244a22cdd6f4f9"
+        }
+      ]
+    }
+  ]
+}
