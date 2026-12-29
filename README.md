@@ -1,6 +1,6 @@
 # Skills
 
-[Project toolbox](TOOLBOX.md) · 23 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
+[Project toolbox](TOOLBOX.md) · 44 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
 
 Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
@@ -20,6 +20,10 @@ Sellbird is #18 in the [project toolbox](TOOLBOX.md#sellbird-in-codex). Install 
 ## Additional creative skills
 
 Resources #19–23 add Anti-Algorithm, Scrolltide AI Studio, Visualize, Shorts Studio Skills and Sprite Stacking. See the [creative skill suite setup](TOOLBOX.md#creative-skill-suite-in-codex) and run `bash scripts/install-creative-skills-codex.sh`.
+
+## Reviewed development tools
+
+Resources #24–44 are listed in the [reviewed toolbox](TOOLBOX.md#reviewed-development-toolbox). Run `python3 scripts/install-reviewed-dev-skills.py --install` to install seven selected Codex skill folders from pinned sources. Run `--verify-installed` to check their file hashes. Other tools are catalogued for separate connection or review, not automatically installed.
 
 ## Available Skills
 
