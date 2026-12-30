@@ -1,5 +1,9 @@
 # Skills Repo Instructions
 
+## Owner-approved AI Learning Loop
+
+For new work, follow [AI Learning Loop V1.0](ai-learning-loop/CONSTITUTION.md) and `$ai-learning-loop`: clarify in 1–3 questions, confirm the goal, present the execution plan and knowledge checks, then wait for explicit plan approval before changing files or writing code. Continue approved plans independently; explain completed steps and stop before material deviations. A disclosed small correction or explicit `skip the loop` bypasses learning checkpoints only, never spending, tool installation, privacy or deployment permissions. Spec Kit remains the first technical workflow. Preserve existing project instructions; apply stricter controls where appropriate. See the [tool verification](governance/tool-verification.md), [quality gates](governance/production-quality-gates.md), [privacy](governance/privacy-and-telemetry.md) and [cost](governance/cost-control.md) standards.
+
 ## New project kickoff
 
 Start every new project with [spec-kit](https://github.com/github/spec-kit) before using any other tool in the [project toolbox](TOOLBOX.md). Follow this order.
@@ -12,13 +16,15 @@ For new skills, use the lowercase, hyphenated skill folder name as the `name` in
 
 ## Auto-installing skills to connected harnesses
 
-After creating or editing any skill (single `<skill>/SKILL.md` or bundled `<pack>/skills/<skill>/SKILL.md`), install it to all connected T3 Code harnesses before finishing:
+After creating or editing any maintained, approved skill (single `<skill>/SKILL.md` or bundled `<pack>/skills/<skill>/SKILL.md`), install it to all connected T3 Code harnesses before finishing:
 
 ```bash
 ./scripts/install-skills.sh <skill-or-pack-name>
 ```
 
-This syncs to Claude (`~/.claude/skills`), Codex (`~/.codex/skills` and `~/.agents/skills`), and Antigravity (`~/.gemini/config/skills`). Git `post-commit` and `post-merge` hooks also run this automatically for changed skills (`./scripts/install-skills.sh --install-hooks` to set up on a fresh clone).
+Before using this legacy installer, inspect the target directories: it uses rsync --delete and can overwrite or remove custom files. Refuse conflicting installations; no automatic hooks or third-party installation without applicable approval. For the Learning Loop use the conflict-safe installer below.
+
+This syncs to Claude (`~/.claude/skills`), Codex (`~/.codex/skills` and `~/.agents/skills`), and Antigravity (`~/.gemini/config/skills`). If intentionally enabled on an authorized machine, Git `post-commit` and `post-merge` hooks also run this automatically for changed skills (`./scripts/install-skills.sh --install-hooks` to set up on a fresh clone).
 
 ## Frontend design (MotionSites)
 
@@ -56,3 +62,7 @@ After spec-kit planning, map applicable requirements to tasks and acceptance tes
 For original media use $motion-graphics-quality with existing cinematic-game-rendering and social-media-studio; verify muted and audible exports and run bounded visual critique. For research use $lawful-research. Prioritize learner privacy and cross-tenant denial in career-counselling and bounded rendering jobs, audio QA and cost limits in AI Social Media Studio.
 
 Sync the eight original skills with the existing scripts/install-skills.sh workflow on authorized connected harnesses; repository commits alone do not establish local installation.
+
+## Learning Loop skill setup
+
+Use `python3 scripts/install-learning-loop.py --install --dest "$HOME/.codex/skills"` and `--verify-installed` with the same destination. Only the maintained Learning Loop text is copied; differing installs are refused and no hooks or external programs are invoked. Use an explicit destination per authorized harness; never assume an installation on another device.
