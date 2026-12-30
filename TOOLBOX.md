@@ -91,6 +91,16 @@ Start every new project with spec-kit before using any other resource.
 83. [n8n](https://github.com/n8n-io/n8n) — Optional approved workflow orchestration when the local-first process needs scheduling/integrations; license, hosting, credential and platform approval review.
 84. [Metabase](https://github.com/metabase/metabase) — Optional aggregate analytics dashboard, evaluate only after reporting volume justifies a separate service.
 
+85. [AI Learning Loop](./ai-learning-loop/) — Owner-approved governance, clarification and plan gates.
+86. [Authentication and database security](./authentication-database-security/) — Role and tenant isolation evidence.
+87. [Secrets protection](./secrets-protection/) — Credential protection and redacted scans.
+88. [Rate limiting and AI cost](./rate-limiting-ai-cost/) — Atomic quotas and cost controls.
+89. [Background job reliability](./background-job-reliability/) — Bounded processing and retry evidence.
+90. [Safe caching](./safe-caching/) — Tenant-scoped cache controls.
+91. [Load testing evidence](./load-testing-evidence/) — Bounded synthetic staging tests.
+92. [Motion graphics quality](./motion-graphics-quality/) — Original rendering and audio checks.
+93. [Lawful research](./lawful-research/) — Authorized sources and provenance.
+
 Use #11’s `/spec` workflow for additional specification review and #13 for execution when needed.
 
 ## MotionSites in Codex
@@ -214,3 +224,7 @@ python3 social-media-studio/scripts/studio.py verify ./private-studio-pilot
 The prototype renders two silent illustrated 9:16 variants, creates platform-specific draft copy, scene timing and a hash-based review pack. A changed content file invalidates approval; the handoff command is local/manual only and does not publish. The sample contains placeholder accounts and cannot be approved. Use the example CSV solely to exercise analytics code (synthetic data). The geometric block mode is original 2.5D illustration, not a copy of Roblox or another proprietary game. For rich 3D, use Blender or another authorized engine and original assets.
 
 [toolbox-social-resources.json](toolbox-social-resources.json) records tool source pins and activation modes. FFmpeg was verified in the available executor; the other runtime entries are references, not new installed services. No social account, paid service, automation runner, API or scheduler has been connected. Reuse the existing Monday LinkedIn drafting task without changing or starting it as part of installation. Actual publishing requires appropriate platform capabilities and explicit account/content authorization.
+
+## Learning Loop and production specialists (#85–93)
+
+Read [AI Learning Loop V1.0](ai-learning-loop/CONSTITUTION.md) before new work; Spec Kit remains the first technical development workflow after approval checkpoints. The eight existing specialist skills are registered here, not duplicated or declared installed. See [tool verification](governance/tool-verification.md), [quality gates](governance/production-quality-gates.md), [privacy](governance/privacy-and-telemetry.md) and [cost](governance/cost-control.md). Install the maintained Learning Loop text safely with `python3 scripts/install-learning-loop.py --install --dest "$HOME/.codex/skills"`; verify with `--verify-installed`. No third-party runtime installation or external connection is performed.
