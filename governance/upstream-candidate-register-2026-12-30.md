@@ -4,7 +4,7 @@ Phase 4 first-pass source review. Official upstream repository HEAD, README and 
 
 | Upstream / exact reviewed revision | Root code license observation | Disposition | Rationale and remaining check |
 |---|---|---|---|
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic/tree/07e41b240ad41e3831732b2257e491882b6c4ef3) · `07e41b240ad41e3831732b2257e491882b6c4ef3` | MIT | Priority text-skill review | Original motion design; overlaps #46/#73/#91–92; inspect references/assets, licensing of music and runtime before approval. |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic/tree/07e41b240ad41e3831732b2257e491882b6c4ef3) · `07e41b240ad41e3831732b2257e491882b6c4ef3` | MIT | Priority text-skill review | Original motion design; overlaps #46/#73/#92; inspect references/assets, licensing of music and runtime before approval. |
 | [ohernandezdev/pdfblood](https://github.com/ohernandezdev/pdfblood/tree/f78c9c414c4356d9a09405b05e18d1ee9845a123) · `f78c9c414c4356d9a09405b05e18d1ee9845a123` | MIT | Candidate for isolated benchmark | Compare with existing PDF capabilities #45; untrusted document parsing and report fidelity need synthetic corpus tests. |
 | [SnaetWarre/pulse](https://github.com/SnaetWarre/pulse/tree/de5260b777d2cd12ccc4a2557cf37c792058b0d0) · `de5260b777d2cd12ccc4a2557cf37c792058b0d0` | MIT | Hold: experimental | Upstream warns language is pre-alpha and no production use; never store irreplaceable data. Prefer existing DB or Valkey. |
 | [tryalan-ai/bpip](https://github.com/tryalan-ai/bpip/tree/6de5a77c871899b54a0e2d796c63e69df7d45c21) · `6de5a77c871899b54a0e2d796c63e69df7d45c21` | MIT | Hold: experimental | Upstream explicitly experimental/pre-alpha; retain pip and existing locked dependency tooling. |
