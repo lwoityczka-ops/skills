@@ -228,3 +228,7 @@ The prototype renders two silent illustrated 9:16 variants, creates platform-spe
 ## Learning Loop and production specialists (#85–93)
 
 Read [AI Learning Loop V1.0](ai-learning-loop/CONSTITUTION.md) before new work; Spec Kit remains the first technical development workflow after approval checkpoints. The eight existing specialist skills are registered here, not duplicated or declared installed. See [tool verification](governance/tool-verification.md), [quality gates](governance/production-quality-gates.md), [privacy](governance/privacy-and-telemetry.md) and [cost](governance/cost-control.md). Install the maintained Learning Loop text safely with `python3 scripts/install-learning-loop.py --install --dest "$HOME/.codex/skills"`; verify with `--verify-installed`. No third-party runtime installation or external connection is performed.
+
+### Upstream review queue (not installed)
+
+See [candidate register — 30 December 2026](governance/upstream-candidate-register-2026-12-30.md) for 29 pinned first-pass upstream checks. The reviewed candidates are deliberately not counted among the 93 registered resources. Source identity and license observations do not establish runtime safety or grant installation approval.
