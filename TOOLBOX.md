@@ -100,6 +100,7 @@ Start every new project with spec-kit before using any other resource.
 91. [Load testing evidence](./load-testing-evidence/) — Bounded synthetic staging tests.
 92. [Motion graphics quality](./motion-graphics-quality/) — Original rendering and audio checks.
 93. [Lawful research](./lawful-research/) — Authorized sources and provenance.
+94. [Advanced rendering](./advanced-rendering/) — Adaptive visual decisions and original hybrid stickman production.
 
 Use #11’s `/spec` workflow for additional specification review and #13 for execution when needed.
 
@@ -232,3 +233,6 @@ Read [AI Learning Loop V1.0](ai-learning-loop/CONSTITUTION.md) before new work; 
 ### Upstream review queue (not installed)
 
 See [candidate register — 30 December 2026](governance/upstream-candidate-register-2026-12-30.md) for 29 pinned first-pass upstream checks. The reviewed candidates are deliberately not counted among the 93 registered resources. Source identity and license observations do not establish runtime safety or grant installation approval.
+
+## Advanced rendering V2.1 (#94)
+Use the orchestration skill with #92 motion graphics, original-short-video, cinematic-game-rendering and social-media-studio, rather than installing overlapping packs. See [rendering candidate register](governance/rendering-candidate-register-2026-12-30.md) for the six pinned upstream reviews and unresolved guide. No candidate is accepted for execution or installation.

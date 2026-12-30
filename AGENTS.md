@@ -66,3 +66,6 @@ Sync the eight original skills with the existing scripts/install-skills.sh workf
 ## Learning Loop skill setup
 
 Use `python3 scripts/install-learning-loop.py --install --dest "$HOME/.codex/skills"` and `--verify-installed` with the same destination. Only the maintained Learning Loop text is copied; differing installs are refused and no hooks or external programs are invoked. Use an explicit destination per authorized harness; never assume an installation on another device.
+
+## Advanced rendering V2.1
+For every relevant active/future original visual project after Spec Kit planning, evaluate [advanced-rendering](advanced-rendering/SKILL.md), including the 16-technique matrix and adaptive quality decisions. Reuse existing render engines and skills. Prioritize hybrid Tavi continuity, understandable motion, storyboard approval before production renders and independent final release review. Shape Safari remains unchanged until separately authorized. No unverified third-party installation or extra spending. Record evidence and limitations; no unnecessary effects or architecture changes.

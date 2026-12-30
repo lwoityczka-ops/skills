@@ -15,3 +15,5 @@ Use this for an entire campaign, recurring editorial batch, or original video ex
 6. Use social-performance-loop for comparable measurement windows and one next experiment. Never invent results or automate spam, engagement, deletion, DMs or account login.
 
 Read references/workflow.md for tool routing and the command examples. The local scripts require Python, Pillow, FFmpeg and ffprobe; no accounts or cloud calls. Never publish or connect from an install command. Ask for a decision only when a real risk, paid service, account action or missing critical fact prevents progress.
+
+Use advanced-rendering for adaptive visual quality, hybrid stickman continuity and a snapshot-bound storyboard checkpoint before production rendering. Existing legacy scripts may create explicitly synthetic previews/tests; final human approval and manual handoff remain separate.
