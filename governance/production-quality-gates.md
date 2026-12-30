@@ -16,3 +16,7 @@ Use launch-security-gate and production-performance-gate before a real launch an
 | Licensing and recovery | License/asset ledger, restore test and documented rollback |
 
 Each record: control, criticality, applicability, result (PASS/FAIL/NOT TESTED/N/A), evidence link or command, environment, accountable owner and next action. N/A requires rationale. Unresolved critical FAIL or NOT TESTED blocks release. No test result certifies legal compliance, psychometric validation or independent release approval. No production or destructive testing without authorization.
+
+## Local structural evidence check
+
+Copy `governance/evidence-example.json` into an authorized private project location; fill with actual test records. Run `python3 scripts/check-production-evidence.py path/to/report.json`. The checker requires all ten control categories, assigned evidence and owners, valid statuses, rationales for N/A, and blocks critical FAIL/NOT TESTED. It cannot validate the truth of a reference, assess whether criticality/applicability was incorrectly downgraded, or authorize production. An accountable reviewer must check that independently. The example deliberately fails. Run `python3 tests/test_production_evidence.py` for six synthetic tests of the structure and blocking logic.
