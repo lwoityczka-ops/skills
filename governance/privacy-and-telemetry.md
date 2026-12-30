@@ -1,0 +1,3 @@
+# Privacy and telemetry review
+
+Before selecting a tool, map data entering, leaving and remaining on device. Document permissions, default telemetry, optional analytics, crash reports, model/API providers, retention, deletion, export and network destinations. Verify claims against official documentation and observed behavior in an isolated environment; if untested, say so. Prefer local processing and minimal permissions. Never disclose secrets, personal data or proprietary material to an unapproved service. Use synthetic fixtures and redact logs. Risk assess learner/child records with independent qualified privacy and safeguarding review before real use. No assumed consent from a checkbox or AI output.

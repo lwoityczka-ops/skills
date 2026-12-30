@@ -1,0 +1,3 @@
+# Cost control and scale
+
+Default additional spending R0 until owner approves a specific amount, service, period and limit. Document existing subscriptions separately; free tiers are not guarantees. Estimate fixed hosting, compute, storage, egress, model usage, backup and monitoring at expected and peak volume. Use mocks and local assets for evaluation. No trial with billing exposure unless explicitly approved. Budget reservations and global/user/tenant quota enforcement must be atomic for paid AI APIs; fail closed and reconcile on uncertain outcomes. Define alerts, hard stops, recovery and usage reporting. Scale only after observed capacity or reliability problems justify it; do not add a service simply because it is popular.

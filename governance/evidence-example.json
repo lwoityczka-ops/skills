@@ -1,0 +1,88 @@
+{
+  "project": "synthetic template only",
+  "revision": "replace with commit SHA",
+  "environment": "isolated staging",
+  "reviewer": "assign accountable reviewer",
+  "controls": [
+    {
+      "id": "functionality",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "auth-db",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "secrets-dependencies",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "privacy",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "rate-cost",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "background-jobs",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "cache",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "load-observability",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "visual-accessibility",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    },
+    {
+      "id": "licensing-recovery",
+      "status": "NOT TESTED",
+      "critical": true,
+      "owner": "assign owner",
+      "evidence": "No test run; example only",
+      "next_action": "Define applicability and test"
+    }
+  ]
+}
