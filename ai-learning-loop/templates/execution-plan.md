@@ -1,0 +1,12 @@
+# Execution plan
+- Confirmed goal and approval reference:
+- Current baseline / branch:
+- Steps in order (output, verification, estimated effort/cost for each):
+- Assumptions and dependencies:
+- Alternatives rejected and why:
+- Trade-offs and risk controls:
+- Recovery/rollback:
+- Material deviations requiring reapproval:
+- Teaching and knowledge-check topics:
+- Separate approvals required (third-party installations, spending, deployment, accounts):
+- Owner plan approval (date, decision, reference): PENDING
