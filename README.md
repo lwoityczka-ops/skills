@@ -1,6 +1,6 @@
 # Skills
 
-[Project toolbox](TOOLBOX.md) · 84 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
+[Project toolbox](TOOLBOX.md) · 93 resources in priority order. Start with the [spec-kit kickoff instructions](AGENTS.md#new-project-kickoff).
 
 Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
 
@@ -32,6 +32,10 @@ Resources #45–70 include two full upstream skill packs, five original engineer
 ## Social Media Studio
 
 Resources #71–84 extend the toolkit with a complete original content workflow. See the [studio operating guide](social-media-studio/references/workflow.md) and install ten selected skills with `python3 scripts/install-social-studio.py --install`. Verify with `python3 scripts/install-social-studio.py --verify-installed`. The local demo can render silent stick-figure and original block-world videos, build a draft review pack and analyze comparable aggregate metrics. No social accounts are connected or posts published.
+
+## AI Learning Loop
+
+Start with the [owner-approved constitution](ai-learning-loop/CONSTITUTION.md) and [skill](ai-learning-loop/SKILL.md). Follow the goal and plan approval checkpoints while retaining Spec Kit. Use `python3 scripts/install-learning-loop.py --install --dest "$HOME/.codex/skills"` and verify with `--verify-installed`. No external dependencies are installed.
 
 ## Available Skills
 
