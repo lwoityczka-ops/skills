@@ -56,3 +56,7 @@ After spec-kit planning, map applicable requirements to tasks and acceptance tes
 For original media use $motion-graphics-quality with existing cinematic-game-rendering and social-media-studio; verify muted and audible exports and run bounded visual critique. For research use $lawful-research. Prioritize learner privacy and cross-tenant denial in career-counselling and bounded rendering jobs, audio QA and cost limits in AI Social Media Studio.
 
 Sync the eight original skills with the existing scripts/install-skills.sh workflow on authorized connected harnesses; repository commits alone do not establish local installation.
+
+## Account-wide master-stack workflow
+
+Use the owner's ECC master-stack governance (isolated review branches, Spec Kit/AI Learning Loop, privacy/security, deny-all MCP policy, R0 effective spend, independent review). Third-party integrations are candidates only until explicitly approved. Do not log child/client records or secrets, auto-merge, auto-publish, or run unauthorised security tests.
